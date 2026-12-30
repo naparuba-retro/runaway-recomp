@@ -24,3 +24,4 @@ logs/
 # outputs of the build app; old decompiled tables kept on this PC only
 out/
 private/
+recompdata/

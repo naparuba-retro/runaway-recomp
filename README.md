@@ -33,6 +33,13 @@ The hint notebook: it knows where you are and helps in three steps, from a nudge
 Nothing is installed on the system. The builder downloads what it needs (Python, Java, Ghidra, the Microsoft C++ compiler, a DirectX
 library) from their official sites into its own folder, under their respective licences; about 15 GB of free space is recommended.
 
+## RecompLauncher
+
+`recomplauncher.json` lets [RecompLauncher](https://recomplauncher.com) set up and start the games: you point it at your installed folders and accept
+the Microsoft compiler licence. It builds from a copy of each game kept in its `recompdata` folder (about 15 GB for the tools, plus 5 to 8 GB per
+game); your own install is only read. `python tools/release.py <version>` makes the release zip. Not tried with the launcher itself, on a fresh PC
+or under Proton.
+
 ## What is in this repository
 
 No game program, data, video or decompiled listing: those are read from your installed copy when you build (the game artwork in the
