@@ -109,6 +109,7 @@ static void rt_to_game(int* x, int* y) { int v[4], sh = rt_crop ? 768 - RT_CUT :
 typedef int (__stdcall *rt_pfn)();
 static rt_pfn rt_o_create, rt_o_setmode, rt_o_coop, rt_o_flip, rt_o_attached, rt_o_ddcreate;
 static int *rt_ffront, *rt_fback;      /* the game's front and back surfaces, in memory, while the screen is scaled */
+static int *rt_comp, *rt_ddobj;      /* the picture plus our drawings, put together in memory: the screen gets both at once (else they blink) */
 static int rt_patched_dd, rt_patched_surf;
 int __stdcall VirtualProtect(void*, unsigned, unsigned, unsigned*);
 static void rt_patch(void* obj, int idx, void* fn, rt_pfn* keep) {
@@ -135,6 +136,8 @@ static int __stdcall rt_w_create(int* dd, unsigned* desc, int** out, void* outer
     if (rt_scale && desc && desc[1] == 0x21 && desc[26] == 0x218) {      /* the game's front surface with its back buffer: the real screen is ours, the game gets two in memory */
         unsigned d[31]; unsigned* dd2;
         if (rt_real) { (**(code**)(*rt_real + 8))(rt_real); rt_real = 0; }      /* the game sets the screen up again */
+        if (rt_comp) { (**(code**)(*rt_comp + 8))(rt_comp); rt_comp = 0; }
+        rt_ddobj = dd;
         rt_ffront = rt_fback = 0;      /* (the game lets go of its own surfaces itself) */
         memset(d, 0, sizeof d); d[0] = 0x7c; d[1] = 1; d[26] = 0x200;
         hr = rt_o_create(dd, d, &rt_real, 0);
@@ -222,6 +225,7 @@ static void rt_snap(int* px, int* py, int reach) {      /* a point on nothing go
     if (rt_zone_at(*px, *py)) return;
     for (r = 4; r <= reach; r += 4) for (i = 0; i < 16; i++) { x = *px + dir[i][0] * r / 16; y = *py + dir[i][1] * r / 16; if (rt_zone_at(x, y)) { *px = x; *py = y; return; } }
 }
+static int rt_chapters(void) { return RT_U16(0xfdb7b6) == 6000; }      /* the chapter choice: no icons over its pictures */
 static int rt_scene_on(void) { return RT_U8(0x160ff80) && !RT_U8(0xf92834) && !RT_U8(0xfdb7d8); }      /* (0xfdb7d8: the options, load and save screens are up) */
 
 /* ---------------------------------------------------------------- feeding the game */
@@ -357,7 +361,7 @@ static void rt_draw(void* dc) {
         }
         G.select(dc, oldserif); G.select(dc, edge); G.del(serif); G.del(plate); G.del(lit); G.del(gold); G.del(fine);
     }
-    if (rt_scene_on() && rt_crop) {
+    if (rt_scene_on() && rt_crop && !rt_chapters()) {
         int b, cx, k, by;
         for (b = 1; b <= 3; b++) {
             cx = b == 1 ? 820 : b == 2 ? 980 : 660; by = 118;
@@ -383,13 +387,15 @@ void rt_present(void) {      /* the game's front surface (in memory) onto the re
     { unsigned dsc[31]; memset(dsc, 0, sizeof dsc); dsc[0] = 0x7c; if ((**(code**)(*rt_real + 0x58))(rt_real, dsc) == 0 && dsc[3] >= 640 && dsc[2] >= 480) { if ((int)dsc[3] != rt_sw || (int)dsc[2] != rt_sh) cleared = 0; rt_sw = dsc[3]; rt_sh = dsc[2]; } }
     rt_view(v); rs[0] = 0; rs[1] = rt_crop ? RT_CUT : 0; rs[2] = 1024; rs[3] = 768; rd[0] = v[0]; rd[1] = v[1]; rd[2] = v[0] + v[2]; rd[3] = v[1] + v[3];
     if (!cleared) { unsigned fx[25]; memset(fx, 0, sizeof fx); fx[0] = 100; (**(code**)(*rt_real + 0x14))(rt_real, 0, 0, 0, 0x01000400, fx); cleared = 1; }
+    rt_redraw = 0;
+    if (!carnet_is_open() && (n_shown() || rt_labels || (rt_video_on() && rt_skip_shown) || (rt_eye_n && GetTickCount() - rt_eye_at < 4400) || (rt_dbig && rt_dlg_on()) || (rt_scene_on() && rt_crop) || (rt_mode == 2 && rt_down))) {
+        if (!rt_comp) { unsigned d[31]; memset(d, 0, sizeof d); d[0] = 0x7c; d[1] = 7; d[2] = 768; d[3] = 1024; d[26] = 0x840; if (rt_o_create(rt_ddobj, d, &rt_comp, 0)) rt_comp = 0; }
+        if (rt_comp && (**(code**)(*rt_comp + 0x14))(rt_comp, 0, front, 0, 0x01000000, 0) == 0 && (**(code**)(*rt_comp + 0x44))(rt_comp, &dc) == 0) {
+            rt_draw(dc); (**(code**)(*rt_comp + 0x68))(rt_comp, dc); front = rt_comp;
+        }
+    }
     hr = (**(code**)(*rt_real + 0x14))(rt_real, rd, front, rs, 0x01000000, 0);
     if (hr == (int)0x887601c2) (**(code**)(*rt_real + 0x6c))(rt_real);
-    rt_redraw = 0;
-    if (!carnet_is_open() && (n_shown() || rt_labels || (rt_video_on() && rt_skip_shown) || (rt_eye_n && GetTickCount() - rt_eye_at < 4400) || (rt_dbig && rt_dlg_on()) || (rt_scene_on() && rt_crop) || (rt_mode == 2 && rt_down)) && (**(code**)(*rt_real + 0x44))(rt_real, &dc) == 0) {
-        G.mapmode(dc, 8); G.wext(dc, 1024, rt_crop ? 768 - RT_CUT : 768, 0); G.worg(dc, 0, rt_crop ? RT_CUT : 0, 0); G.vext(dc, v[2], v[3], 0); G.vorg(dc, v[0], v[1], 0);
-        rt_draw(dc); (**(code**)(*rt_real + 0x68))(rt_real, dc);
-    }
 }
 /* ---------------------------------------------------------------- the finger */
 void rt_confirm_set(int on) { rt_confirm_on = on; rt_confirm_armed = 0; if (on) printf("r2 touch: confirmation asked\n"); }
@@ -418,7 +424,7 @@ static int rt_filter(unsigned msg, unsigned wp, int x, int y) {      /* 1 = ours
     if (rb.step) return msg != 0x200 || (wp & 1);
     if (msg == 0x201 || msg == 0x203) {
         if (!rt_scene_on()) return 0;
-        { int b = rt_btn_at(x, y); if (b) { rt_btn = b; rt_down = 3; rt_x = x; rt_y = y; rt_redraw = 1; return 1; } }
+        { int b = rt_btn_at(x, y); if (b && rt_chapters() && b != 2) b = 0; if (b) { rt_btn = b; rt_down = 3; rt_x = x; rt_y = y; rt_redraw = 1; return 1; } }
         if (y < 0x54) return 0;
         if (y > 0x2ab) { rt_down = 4; rt_x = rt_x0 = x; rt_y = rt_y0 = y; rt_travel = 0; return 1; }      /* the bottom band (the lines of a conversation): a touch is a click there */
         rt_down = 1; rt_x = rt_x0 = x; rt_y = rt_y0 = y; rt_travel = 0; rt_labels = 0; rt_hot = -1; rt_t0 = GetTickCount(); rt_redraw = 1; return 1;
