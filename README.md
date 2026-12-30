@@ -9,6 +9,22 @@ installed copy of each game. Windows, and Steam Deck through Proton.
 | Runaway 2: The Dream of the Turtle | static translation of the program | a few minutes | finished end to end on PC; does not start under Proton yet |
 | Runaway 3: A Twist of Fate | static translation of the program | a few minutes | trial version: unexplained block in chapter 4 (pool); touch and Deck untested |
 
+## Screenshots
+
+The builder, with the three games:
+
+![The Runaway Builder showing the three games, all built](docs/images/builder.jpg)
+
+Touch controls (Runaway 1): hold a finger on an object to choose an action, or tap the eye to see everything you can act on.
+
+| Hold on an object | The eye button |
+|---|---|
+| ![Action labels above an object held with a finger](docs/images/touch-actions.jpg) | ![Markers on every usable object of a scene](docs/images/touch-highlight.jpg) |
+
+The hint notebook: it knows where you are and helps in three steps, from a nudge to the full solution (texts in French for now).
+
+![The hint notebook open beside the scene](docs/images/hint-notebook.jpg)
+
 ## Use
 
 1. Install the games (GOG releases; developed and tested with the French ones).
@@ -19,7 +35,8 @@ library) from their official sites into its own folder, under their respective l
 
 ## What is in this repository
 
-No game program, data, video or decompiled listing: those are read from your installed copy when you build. The one exception is
+No game program, data, video or decompiled listing: those are read from your installed copy when you build (the game artwork in the
+screenshots above belongs to its owners). The one exception is
 `fixes/`, the publisher's own data fix for a crash in chapter 6 of the French Runaway 2, applied by the builder to that exact broken file.
 
 | Folder | Content |
