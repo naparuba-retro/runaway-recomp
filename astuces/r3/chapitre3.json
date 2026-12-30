@@ -1,0 +1,85 @@
+{
+  "jeu": "runaway3",
+  "chapitre": 3,
+  "etapes": [
+    {
+      "id": "cabane",
+      "apres": [],
+      "fait": {
+        "un": [
+          {
+            "tous": [
+              "a_gants_boxe",
+              "a_pince"
+            ]
+          },
+          "a_cles"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "a_gants_boxe"
+        },
+        {
+          "id": "2",
+          "fait": "a_spatule"
+        },
+        {
+          "id": "3",
+          "fait": "a_pince"
+        }
+      ]
+    },
+    {
+      "id": "cles",
+      "apres": [
+        "cabane"
+      ],
+      "fait": "a_cles",
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "a_hamecon"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3",
+          "fait": "a_enveloppe"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "cles"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        }
+      ]
+    }
+  ]
+}

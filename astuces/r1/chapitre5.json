@@ -1,0 +1,102 @@
+{
+  "jeu": "runaway1",
+  "chapitre": 5,
+  "etapes": [
+    {
+      "id": "descente",
+      "apres": [],
+      "fait": {
+        "un": [
+          "c5_objet8",
+          "c5_objet9",
+          "c5_objet11"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "crypte",
+      "apres": [
+        "descente"
+      ],
+      "fait": "c5_objet9",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "tomahawk",
+      "apres": [
+        "crypte"
+      ],
+      "fait": {
+        "un": [
+          "c5_objet11",
+          "c5_objet12",
+          "c5_objet13"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        }
+      ]
+    },
+    {
+      "id": "corde",
+      "apres": [
+        "tomahawk"
+      ],
+      "fait": {
+        "un": [
+          "c5_objet12",
+          "c5_objet13"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "attelle",
+      "apres": [
+        "corde"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    }
+  ]
+}

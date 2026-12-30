@@ -1,0 +1,36 @@
+{
+  "cabane": {
+    "titre": "Fouiller la cabane et ses abords",
+    "indice": "Regardez partout : bibliothèque, cuisine, dessous du pont.",
+    "piste": "Trois objets : des gants, un ustensile, un outil coupant.",
+    "reponse": {
+      "1": "Prenez les gants de boxe près de l'entrée.",
+      "2": "Côté cuisine, prenez la spatule.",
+      "3": "Sous le pont : la pince coupante."
+    }
+  },
+  "cles": {
+    "titre": "Récupérer les clés",
+    "indice": "Bennett les a, puis elles filent sous le meuble.",
+    "piste": "Un hameçon pour les pêcher.",
+    "reponse": {
+      "1": "Sur le porche, coupez un hameçon.",
+      "2": "Parlez au docteur Bennett jusqu'aux clés.",
+      "3": "Avec la spatule, sortez l'enveloppe, puis pêchez les clés."
+    }
+  },
+  "fin": {
+    "titre": "Éloigner Bennett, convaincre le shérif et trouver l'ordinateur",
+    "indice": "La remise est maintenant ouverte. Un trophée à l'étage porte quelque chose.",
+    "piste": "Un surnom au dos d'un médaillon, puis des bâtonnets au fond d'un puits.",
+    "reponse": {
+      "1": "Dans la remise, prenez lunettes de plongée et corde.",
+      "2": "Lisez l'enveloppe avec les lunettes et parlez-en à Bennett.",
+      "3": "À l'étage : médaillon, arc et flèche.",
+      "4": "Recomposez le dernier numéro, appelez Bennett : « Nounourschou ». Redites-le au shérif.",
+      "5": "Dans la salle de bain, prenez les bâtonnets ; jetez-les dans le puits.",
+      "6": "Flèche et corde : repêchez la botte, l'ordinateur est dedans.",
+      "7": "Branchez-le à l'étage ; le mot de passe se lit sur les gants avec les lunettes : « Ouragan »."
+    }
+  }
+}

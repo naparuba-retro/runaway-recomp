@@ -1,0 +1,26 @@
+# Everything derived from the game (decompiled code, recompiled code, extracted assets, text, binaries) stays out of git.
+# Only the hand-written sources, the generators and the Ghidra/emulation scripts are tracked.
+build/
+data/
+*.exe
+*.dll
+*.obj
+*.pdb
+*.pch
+*.bmp
+__pycache__/
+recordings/
+
+# publisher data fixes: only the ones the builder applies are tracked
+fixes/**/*.zip
+!fixes/runaway2/RUN2_Correctif_Chap6_Metaboli.zip
+
+# the build app keeps everything it downloads and writes here (nothing goes on the system)
+home/
+runtime/
+work/
+logs/
+
+# outputs of the build app; old decompiled tables kept on this PC only
+out/
+private/

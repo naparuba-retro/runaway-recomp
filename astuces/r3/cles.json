@@ -1,0 +1,173 @@
+{
+  "jeu": "runaway3",
+  "cles": {
+    "a_crochet": {
+      "type": "objet"
+    },
+    "a_marteau": {
+      "type": "objet"
+    },
+    "a_gravats": {
+      "type": "objet"
+    },
+    "a_mallette": {
+      "type": "objet"
+    },
+    "a_chalumeau": {
+      "type": "objet"
+    },
+    "a_jus": {
+      "type": "objet"
+    },
+    "a_ficelle": {
+      "type": "objet"
+    },
+    "a_telephone": {
+      "type": "objet"
+    },
+    "a_costume": {
+      "type": "objet"
+    },
+    "a_prospectus": {
+      "type": "objet"
+    },
+    "a_banderole": {
+      "type": "objet"
+    },
+    "a_peinture": {
+      "type": "objet"
+    },
+    "a_masque": {
+      "type": "objet"
+    },
+    "a_poule": {
+      "type": "objet"
+    },
+    "a_script": {
+      "type": "objet"
+    },
+    "a_plan": {
+      "type": "objet"
+    },
+    "a_epingle": {
+      "type": "objet"
+    },
+    "a_billets": {
+      "type": "objet"
+    },
+    "laverie_ouverte": {
+      "type": "drapeau",
+      "adresse": "0xc6fccd",
+      "au_moins": 1,
+      "chapitre": 6
+    },
+    "serveur_daccord": {
+      "type": "drapeau",
+      "adresse": "0xc6fb2f",
+      "au_moins": 1,
+      "chapitre": 6
+    },
+    "mallette_peinte": {
+      "type": "drapeau",
+      "adresse": "0xc6fae3",
+      "au_moins": 1,
+      "chapitre": 6
+    },
+    "mallette_remplie": {
+      "type": "drapeau",
+      "adresse": "0xc6faef",
+      "au_moins": 1,
+      "chapitre": 6
+    },
+    "mallette_piegee": {
+      "type": "drapeau",
+      "adresse": "0xc6fc04",
+      "au_moins": 1,
+      "chapitre": 6
+    },
+    "costume_repasse": {
+      "type": "drapeau",
+      "adresse": "0xc6fcde",
+      "au_moins": 1,
+      "chapitre": 6
+    },
+    "a_sangle": {
+      "type": "objet"
+    },
+    "a_cle_grille": {
+      "type": "objet"
+    },
+    "a_urne_vide": {
+      "type": "objet"
+    },
+    "a_panier": {
+      "type": "objet"
+    },
+    "a_lime": {
+      "type": "objet"
+    },
+    "a_notice": {
+      "type": "objet"
+    },
+    "a_boite_imag": {
+      "type": "objet"
+    },
+    "a_bretelles": {
+      "type": "objet"
+    },
+    "a_cle": {
+      "type": "objet"
+    },
+    "a_poids": {
+      "type": "objet"
+    },
+    "a_bonbons": {
+      "type": "objet"
+    },
+    "a_marqueur": {
+      "type": "objet"
+    },
+    "a_carte": {
+      "type": "objet"
+    },
+    "a_gants_boxe": {
+      "type": "objet"
+    },
+    "a_pince": {
+      "type": "objet"
+    },
+    "a_cles": {
+      "type": "objet"
+    },
+    "a_spatule": {
+      "type": "objet"
+    },
+    "a_hamecon": {
+      "type": "objet"
+    },
+    "a_enveloppe": {
+      "type": "objet"
+    },
+    "a_barre": {
+      "type": "objet"
+    },
+    "a_photocopie": {
+      "type": "objet"
+    },
+    "a_kit": {
+      "type": "objet"
+    },
+    "a_pompe": {
+      "type": "objet"
+    },
+    "a_forceps": {
+      "type": "objet"
+    },
+    "a_grenade": {
+      "type": "objet"
+    },
+    "a_seau": {
+      "type": "objet"
+    }
+  }
+}

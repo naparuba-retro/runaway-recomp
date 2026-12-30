@@ -1,0 +1,95 @@
+{
+  "olivaw": {
+    "titre": "Faire examiner le crucifix",
+    "indice": "La restauratrice n'a pas de temps pour vous. Elle restaure ce qui est sur son étagère.",
+    "piste": "Observez sa façon de travailler, empruntez ses outils, puis glissez le crucifix parmi ses pièces.",
+    "reponse": {
+      "1": "Parlez au professeur Olivaw jusqu'au refus.",
+      "2": "Derrière le store, prenez le pinceau à talc et le vernis incolore.",
+      "3": "Posez discrètement le crucifix sur l'étagère."
+    }
+  },
+  "bureau": {
+    "titre": "Visiter le bureau de Clive",
+    "indice": "Quelque chose se cache derrière la science.",
+    "piste": "Déplacez les livres posés sur le bureau.",
+    "reponse": {
+      "1": "Dans le couloir, regardez la machine à café.",
+      "2": "Entrez chez Clive et prenez les livres sur son bureau."
+    }
+  },
+  "willy": {
+    "titre": "Se faire un allié au sous-sol",
+    "indice": "L'agent d'entretien connaît les bonnes adresses du musée.",
+    "piste": "Parlez-lui, partez, puis revenez.",
+    "reponse": {
+      "1": "Descendez parler à Willy et prenez sa carte.",
+      "2": "Sortez, revenez lui reparler.",
+      "3": "Examinez la carte depuis l'inventaire."
+    }
+  },
+  "code": {
+    "titre": "Entrer au laboratoire d'analyse",
+    "indice": "Quelqu'un connaît le code : faites-lui taper à votre place.",
+    "piste": "Un peu de vernis sur le clavier gardera la trace de ses doigts.",
+    "reponse": {
+      "1": "Vernissez le clavier.",
+      "2": "Appelez Willy au téléphone en vous faisant passer pour l'ami de son client.",
+      "3": "Changez de pièce le temps qu'il reparte.",
+      "4": "Passez le pinceau à talc, puis tapez 8137 et validez."
+    }
+  },
+  "enregistreur": {
+    "titre": "Ouvrir la chambre isotherme",
+    "indice": "Elle n'obéit qu'à une voix.",
+    "piste": "La clé trouvée au labo entre dans le trou du bureau.",
+    "reponse": {
+      "1": "Prenez la clé sur la table du labo.",
+      "2": "Ouvrez le coffre chez Clive et prenez l'enregistreur.",
+      "3": "Enregistrez la voix du professeur Olivaw."
+    }
+  },
+  "masque": {
+    "titre": "Réanimer l'enregistreur",
+    "indice": "Une pile fatiguée reprend vie au grand froid.",
+    "piste": "Il faut de quoi la plonger dans l'azote sans vous brûler.",
+    "reponse": {
+      "1": "Essayez l'enregistreur sur la chambre : il lâche.",
+      "2": "Prenez la louche au fond du labo et posez-y la pile.",
+      "3": "Plongez-la dans l'azote liquide, puis remontez la pile dans l'enregistreur.",
+      "4": "Ouvrez la chambre et prenez le masque."
+    }
+  },
+  "rubis": {
+    "titre": "Donner de la puissance au laser",
+    "indice": "Le masque cache quelque chose de précieux.",
+    "piste": "Combinez-le avec l'objet maya.",
+    "reponse": {
+      "1": "Utilisez le masque avec l'étrange objet maya.",
+      "2": "Récupérez le rubis.",
+      "3": "Placez le rubis dans le laser."
+    }
+  },
+  "cafe": {
+    "titre": "Remplir la machine à café",
+    "indice": "Sans café, pas de restauratrice. L'exposition en a, sous une forme ancienne.",
+    "piste": "Il faut le moudre, puis l'emballer pour que Willy y croie.",
+    "reponse": {
+      "1": "Prenez le pot de grains à l'exposition et montrez-le à Willy.",
+      "2": "Moulez les grains avec la fraise du professeur.",
+      "3": "Récupérez le paquet vide dans la poubelle du couloir et remplissez-le.",
+      "4": "Donnez le paquet à Willy.",
+      "5": "Faites un café à la machine."
+    }
+  },
+  "fin": {
+    "titre": "Récupérer le crucifix et le faire parler",
+    "indice": "Portez la tasse à qui la réclame.",
+    "piste": "Une fois l'objet restauré, direction le scanner.",
+    "reponse": {
+      "1": "Donnez le café au professeur Olivaw.",
+      "2": "Reprenez le crucifix.",
+      "3": "Allez le scanner au laboratoire d'analyse."
+    }
+  }
+}

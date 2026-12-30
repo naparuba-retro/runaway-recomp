@@ -1,0 +1,149 @@
+{
+  "jeu": "runaway1",
+  "chapitre": 6,
+  "etapes": [
+    {
+      "id": "dorita",
+      "apres": [],
+      "fait": "c6_objet21",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4",
+          "fait": "c6_objet21"
+        }
+      ]
+    },
+    {
+      "id": "robbie",
+      "apres": [
+        "dorita"
+      ],
+      "fait": {
+        "tous": [
+          "c6_objet21",
+          {
+            "non": "c6_objet9"
+          }
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "joe",
+      "apres": [
+        "robbie"
+      ],
+      "fait": {
+        "un": [
+          "c6_objet15",
+          "c6_objet12",
+          "c6_objet13",
+          "c6_objet16"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7",
+          "fait": "c6_objet14"
+        },
+        {
+          "id": "8"
+        },
+        {
+          "id": "9"
+        },
+        {
+          "id": "10"
+        }
+      ]
+    },
+    {
+      "id": "oscar",
+      "apres": [
+        "joe"
+      ],
+      "fait": {
+        "un": [
+          "c6_objet13",
+          "c6_objet16"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1",
+          "fait": {
+            "un": [
+              "c6_objet12",
+              "c6_objet13"
+            ]
+          }
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4",
+          "fait": "c6_objet16"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "oscar"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    }
+  ]
+}

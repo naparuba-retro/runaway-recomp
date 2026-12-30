@@ -1,0 +1,31 @@
+{
+  "ruelle": {
+    "titre": "Sortir de la ruelle",
+    "indice": "Cherchez une issue sur le côté.",
+    "piste": "Une échelle.",
+    "reponse": {
+      "1": "Allez à droite et grimpez à l'échelle.",
+      "2": "Pendant l'hypnose, épuisez tous les sujets."
+    }
+  },
+  "camp": {
+    "titre": "Mettre la trantonite à l'abri",
+    "indice": "Il faut un emballage discret et un porteur.",
+    "piste": "Une noix de coco, une colle, et le soldat O'Connor.",
+    "reponse": {
+      "1": "Prenez la trantonite, parlez à O'Connor, fouillez les caisses.",
+      "2": "Coupez la noix de coco, cachez-y la pierre, recollez, confiez-la à O'Connor.",
+      "3": "Grenade sur le boîtier puis sur l'ordinateur, et téléphonez."
+    }
+  },
+  "fin": {
+    "titre": "Préparer une ruse depuis la fenêtre",
+    "indice": "La bibliothèque et le panier fournissent le matériel.",
+    "piste": "Un seau garni et une écharpe repassée.",
+    "reponse": {
+      "1": "Prenez jus d'orange, fer et seau, puis l'écharpe.",
+      "2": "Jus dans le seau, fer sur l'écharpe.",
+      "3": "Utilisez le seau sur la fenêtre."
+    }
+  }
+}

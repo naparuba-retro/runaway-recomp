@@ -1,0 +1,36 @@
+# Chapter 6 (data/solutions/chapitre6.txt), from the save at its start (42, outside Mama Dorita's) to the end of the game.
+# Put together from the commands typed while playing it; not replayed in one go.
+load 42; sleep 10; idle
+# map: crater, then Douglasville; Sushi upstairs at the hotel; poker; Robbie and the trance, tomahawk for Mama Dorita
+go 1; click 24 600; sleep 20; idle; click 892 172; sleep 30; idle; click 440 196; sleep 30; idle
+go 3; sleep 20; idle; act 3 3; pick 1; pick 1; pick 0
+go 1; act 6 2; need 21
+go 1; go 2; go 2; pick 3; pick 0; use 9 3; sleep 20; idle; pick 0
+go 1; click 24 600; sleep 20; idle; click 440 196; sleep 30; idle; go 2; go 2; act 3 3; pick 3; pick 0; need 20
+# sheriff's cell: scalpel; heat it in the hotel fireplace, open the pods
+go 1; go 1; go 4; go 2; act 3 2; need 19; mix 19 20
+go 1; go 1; go 3; take 19; use 19 4; sleep 10; click 20 480; sleep 5; drop; mix 19 20; need 10
+# seeds for Robbie: the seance (its dialogue menu sits lower), Gina's flashback
+go 1; go 2; go 2; use 10 3; sleep 20
+click 200 726; sleep 18; click 200 726; sleep 18; click 200 726; sleep 18; click 200 726; sleep 18; click 200 726; sleep 18; click 200 726; sleep 30; idle
+# back to Douglasville: Sushi, then Saturne upstairs at the saloon
+go 3; go 2; pick 0; go 1; go 1; go 2; go 2; go 2; act 13 3; pick 3; pick 0
+# the caravan: force it with the poker, look, brochure outside
+go 1; go 1; go 1; go 1; click 60 208; sleep 40; idle; act 3 2; use 21 3; sleep 20; idle; act 2 1; go 1; act 4 2; need 14
+go 1; click 440 196; sleep 30; idle; go 3; go 2; use 14 3; sleep 20; idle
+go 1; go 1; go 3; go 2; act 3 3; pick 3; pick 0
+# Sushi's news only plays after leaving the town and coming back
+go 1; go 1; go 1; click 440 196; sleep 30; idle; go 3; go 2; sleep 40; idle; click 512 548; sleep 10; idle
+# nun's habit at the caravan; Gustav and Feodor arrive
+go 1; go 1; click 60 208; sleep 40; idle; go 3; act 2 2; need 15; go 1; sleep 40; idle
+# locomotive: steam, star; Oscar
+click 544 176; sleep 30; idle; go 2; act 3 2; click 208 184; sleep 15; idle; act 5 2; need 12
+go 7; click 816 396; sleep 30; idle; drop; go 2; use 12 4; sleep 60; idle
+go 1; go 1; act 9 3; sleep 20; idle; go 4; act 8 3; sleep 10; idle; act 3 2; need 13
+go 1; go 3; go 2; use 13 3; sleep 20; idle
+go 1; go 1; go 1; click 440 196; sleep 30; idle; go 3; go 2; sleep 40; idle; act 3 3; pick 3; pick 5; pick 3; need 16
+# record the prisoners, then Gina
+pick 0; go 1; go 1; go 4; use 16 8; sleep 40; idle; drop
+go 1; go 1; click 816 396; sleep 30; idle; go 2; sleep 5; idle; click 628 308; sleep 40; idle; mark gina
+# the recording for Sushi: the ending (about 15 minutes, no input needed)
+go 1; click 24 600; sleep 20; idle; click 440 196; sleep 30; idle; go 3; go 2; sleep 15; idle; use 16 3

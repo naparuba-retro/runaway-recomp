@@ -1,0 +1,105 @@
+{
+  "jeu": "runaway3",
+  "chapitre": 1,
+  "etapes": [
+    {
+      "id": "crypte",
+      "apres": [],
+      "fait": {
+        "un": [
+          "a_sangle",
+          "a_cle_grille",
+          "a_urne_vide"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4",
+          "fait": "a_sangle"
+        }
+      ]
+    },
+    {
+      "id": "chapelle",
+      "apres": [
+        "crypte"
+      ],
+      "fait": {
+        "un": [
+          "a_cle_grille",
+          "a_panier"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2",
+          "fait": "a_cle_grille"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "atelier",
+      "apres": [
+        "chapelle"
+      ],
+      "fait": "a_lime",
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "a_notice"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "atelier"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8"
+        }
+      ]
+    }
+  ]
+}

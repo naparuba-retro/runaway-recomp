@@ -1,0 +1,6 @@
+# ADDRESS NUMBER_OF_INT_PARAMETERS (functions that take rectangles by value on the stack)
+0043aa20 15
+0043a840 15
+0043ac00 7
+00409070 12
+00409690 12

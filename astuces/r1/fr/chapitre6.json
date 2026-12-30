@@ -1,0 +1,61 @@
+{
+  "dorita": {
+    "titre": "Interroger Mama Dorita",
+    "indice": "Elle sait parler aux morts, mais il faut y mettre du vôtre.",
+    "piste": "Puis donnez des nouvelles à Gina et à Sushi.",
+    "reponse": {
+      "1": "Demandez à Mama Dorita, puis parlez à Gina.",
+      "2": "Allez voir le cratère.",
+      "3": "À l'hôtel, racontez tout à Sushi.",
+      "4": "Prenez le tisonnier près de la cheminée."
+    }
+  },
+  "robbie": {
+    "titre": "Trouver de quoi entrer en transe",
+    "indice": "Au saloon, un nouveau venu a des recettes. Rien n'est gratuit.",
+    "piste": "Votre hache lui plaira.",
+    "reponse": {
+      "1": "Donnez le tomahawk à Robbie.",
+      "2": "Faites goûter le résultat à Mama Dorita."
+    }
+  },
+  "joe": {
+    "titre": "Retrouver la piste de Joe",
+    "indice": "Il faut d'abord interroger l'au-delà. Le cuisinier attend ses ingrédients.",
+    "piste": "Après la séance, la piste passe par Douglasville : la caravane de Joe, puis Sushi.",
+    "reponse": {
+      "1": "Séparez les gousses de la branche.",
+      "2": "Prenez le scalpel dans la sacoche du docteur.",
+      "3": "Chauffez-le dans la cheminée et ouvrez les gousses.",
+      "4": "Donnez les graines à Robbie, puis suivez la séance.",
+      "5": "Parlez à Sushi, puis à Saturne.",
+      "6": "Forcez la porte au tisonnier.",
+      "7": "Regardez dans le vide-poche.",
+      "8": "Montrez la brochure à Sushi.",
+      "9": "Sortez de la ville, revenez.",
+      "10": "Retournez prendre l'habit de nonne."
+    }
+  },
+  "oscar": {
+    "titre": "Capturer les tueurs",
+    "indice": "Il vous faut un costaud avec de l'autorité.",
+    "piste": "La locomotive a encore quelque chose à cracher.",
+    "reponse": {
+      "1": "Libérez de la vapeur et ramassez l'étoile.",
+      "2": "Donnez l'étoile à Oscar.",
+      "3": "Félicitez-le, puis prenez le sac chez le shérif.",
+      "4": "Portez-le à Sushi."
+    }
+  },
+  "fin": {
+    "titre": "Piéger les Sandretti",
+    "indice": "Un enregistrement peut faire dire n'importe quoi.",
+    "piste": "Il faut les voix des deux tueurs et celle de Gina.",
+    "reponse": {
+      "1": "Parlez cinéma avec Sushi pour obtenir le lecteur.",
+      "2": "Enregistrez les prisonniers.",
+      "3": "Enregistrez Gina chez Mama Dorita.",
+      "4": "Remettez l'enregistrement à Sushi."
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "jeu": "runaway1",
+  "chapitre": 2,
+  "etapes": [
+    {
+      "id": "olivaw",
+      "apres": [],
+      "fait": "c2_objet8",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "bureau",
+      "apres": [
+        "olivaw"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet16",
+          "c2_objet17"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "willy",
+      "apres": [
+        "bureau"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet13",
+          "c2_objet17"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3",
+          "fait": "c2_objet13"
+        }
+      ]
+    },
+    {
+      "id": "code",
+      "apres": [
+        "willy"
+      ],
+      "fait": "c2_objet17",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "enregistreur",
+      "apres": [
+        "code"
+      ],
+      "fait": "c2_objet5",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "masque",
+      "apres": [
+        "enregistreur"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet11",
+          "c2_objet12"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "rubis",
+      "apres": [
+        "masque"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet14",
+          "c2_objet24",
+          "c2_objet25"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2",
+          "fait": "c2_objet12"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "apres": [
+        "rubis"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet15",
+          {
+            "tous": [
+              "c2_objet7",
+              "c2_objet16"
+            ]
+          }
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1",
+          "fait": {
+            "un": [
+              "c2_objet14",
+              "c2_objet24",
+              "c2_objet25"
+            ]
+          }
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5",
+          "fait": "c2_objet15"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "cafe"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    }
+  ]
+}

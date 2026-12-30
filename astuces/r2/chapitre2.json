@@ -1,0 +1,250 @@
+{
+  "jeu": "runaway2",
+  "chapitre": 2,
+  "etapes": [
+    {
+      "id": "bar",
+      "apres": [],
+      "fait": {
+        "un": [
+          "c2_objet5",
+          "c2_objet14"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3",
+          "fait": "c2_objet5"
+        }
+      ]
+    },
+    {
+      "id": "jeton",
+      "apres": [
+        "bar"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet4",
+          "c2_objet10",
+          "c2_objet21",
+          "c2_objet7"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "joshua",
+      "apres": [
+        "jeton"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet13",
+          "c2_objet3",
+          "c2_objet2",
+          {
+            "tous": [
+              "c2_objet6",
+              "c2_objet18",
+              {
+                "non": "c2_objet12"
+              },
+              {
+                "non": "c2_objet15"
+              }
+            ]
+          }
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "bison",
+      "apres": [
+        "joshua"
+      ],
+      "fait": "c2_objet2",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "apres": [
+        "bison"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet10",
+          "c2_objet21",
+          "c2_objet7"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        }
+      ]
+    },
+    {
+      "id": "maquillage",
+      "apres": [
+        "photo"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet7",
+          "c2_objet11",
+          "c2_objet16",
+          "c2_objet17",
+          "c2_objet20"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "prothese",
+      "apres": [
+        "maquillage"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet11",
+          "c2_objet16",
+          "c2_objet17",
+          "c2_objet20"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "coordonnees",
+      "apres": [
+        "prothese"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet16",
+          "c2_objet17",
+          "c2_objet20"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "gps",
+      "apres": [
+        "coordonnees"
+      ],
+      "fait": {
+        "un": [
+          "c2_objet17",
+          "c2_objet20"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "hutte",
+      "apres": [
+        "gps"
+      ],
+      "fait": "c2_objet20",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "hutte"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    }
+  ]
+}

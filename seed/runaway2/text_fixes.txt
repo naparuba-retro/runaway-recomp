@@ -1,0 +1,5 @@
+# old<TAB>new : literal fixes of the generated C
+# FUN_004a2e00 is a buffer offset (0x4a2e00), not a function: Ghidra took the constant for a code address
+DAT_00d68f2c = FUN_004a2e00;	DAT_00d68f2c = (void*)0x4a2e00;
+# FUN_0044e7f0: Ghidra dropped the initialisation of a stack byte array (frames of the central glove box animation), read here through a negative index of the other array
+DAT_0160ff82 = (short)acStack_18[bVar2 - 0x10];	DAT_0160ff82 = (short)((const signed char*)"\x01\x01\x02\x03\x04\x05\x12\x13\x14\x15\x16\x17\x18\x19\x1a\x05\x04\x03\x02\x01")[bVar2];

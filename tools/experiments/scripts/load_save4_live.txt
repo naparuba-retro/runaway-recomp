@@ -1,0 +1,4 @@
+# load save 4, shifted +6s for launch_live restore
+14 key 27
+18 click 189 347
+22 click 477 310

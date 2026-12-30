@@ -1,0 +1,65 @@
+{
+  "jeu": "runaway3",
+  "chapitre": 4,
+  "etapes": [
+    {
+      "id": "materiel",
+      "apres": [],
+      "fait": {
+        "un": [
+          "a_barre",
+          "a_photocopie",
+          "a_kit"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2",
+          "fait": "a_pompe"
+        },
+        {
+          "id": "3",
+          "fait": "a_forceps"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "materiel"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3",
+          "fait": "a_photocopie"
+        },
+        {
+          "id": "4",
+          "fait": "a_kit"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        }
+      ]
+    }
+  ]
+}

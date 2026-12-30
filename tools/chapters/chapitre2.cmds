@@ -1,0 +1,127 @@
+# Chapter 2 from save slot 6 (tools/play.py do @tools/chapters/chapitre2.cmds [MARK]).  Same commands for the original and the native build.
+load 6; sleep 6; idle
+mark debut
+# brush, varnish, crucifix on the shelf
+act 14 2; sleep 6; idle
+act 12 1; sleep 8; idle
+act 12 2; sleep 8; idle
+click 60 660; sleep 6; idle
+click 60 660; sleep 6; idle
+take 7; closebag; click 304 396; sleep 14; idle
+mark crucifix
+# corridor, office, books
+act 1 4; sleep 12; idle
+click 110 345; sleep 10; idle
+act 2 1; sleep 10; idle
+act 3 4; sleep 10; idle
+sleep 4; act 2 2; sleep 10; idle
+mark livres
+# Willy, twice
+act 1 4; sleep 12; idle
+act 1 4; sleep 14; idle
+sleep 3; act 14 3; sleep 14; talk; sleep 8; idle
+mark willy1
+sleep 3; act 13 4; sleep 14; idle
+click 60 480; sleep 12; idle
+act 3 4; sleep 12; idle
+act 1 4; sleep 12; idle
+act 1 4; sleep 14; idle
+sleep 3; act 14 3; sleep 20; talk; sleep 8; idle
+lookitem 13; sleep 3; idle
+mark carte
+# varnish on the keypad, phone call
+act 13 4; sleep 14; idle
+use 9 8; sleep 14; idle
+sleep 8; click 990 330; sleep 10; idle
+click 990 330; sleep 10; idle
+act 10 2; sleep 85; idle
+mark appel
+sleep 20; act 6 4; sleep 14; idle
+move 40 400; sleep 15; act 1 4; sleep 14; idle
+use 10 8; sleep 16; idle
+mark clavier
+sleep 20; click 428 452; sleep 9; click 336 336; sleep 9; click 524 332; sleep 9; click 336 456; sleep 9; click 524 512; sleep 20; idle
+mark labo_analyse
+# voice lock, strange key, safe, recorder
+sleep 6; idle; act 3 1; sleep 14; idle
+act 3 2; sleep 14; idle
+act 4 2; sleep 24; talk; sleep 8; idle
+act 8 2; sleep 14; idle
+act 1 4; sleep 14; idle
+sleep 4; act 3 4; sleep 14; idle
+sleep 5; use 17 3; sleep 18; idle; right; sleep 2
+mark coffre
+act 6 2; sleep 16; idle
+use 17 3; sleep 16; idle; right; sleep 3
+mark enregistreur
+act 1 4; sleep 14; idle
+sleep 4; act 6 4; sleep 16; idle
+move 40 400; sleep 80
+use 5 3; sleep 45; idle; right; sleep 3; idle
+mark voix
+act 1 4; sleep 14; idle
+sleep 4; act 7 4; sleep 16; idle
+sleep 4; use 5 4; sleep 30; idle; right; sleep 3
+mark pile
+# ladle, liquid nitrogen, mask, ruby
+click 1000 560; sleep 10; idle
+click 1000 560; sleep 10; idle
+act 10 2; sleep 14; idle
+sleep 8; combine 6 18; sleep 5; right; sleep 2; click 362 40; sleep 3
+use 18 7; sleep 20; idle; right; sleep 8
+combine 6 5; sleep 5; right; sleep 2; click 362 40; sleep 3
+mark pile_gelee
+click 60 560; sleep 10; idle
+click 60 560; sleep 10; idle
+use 5 4; sleep 30; right; sleep 2; act 5 2; sleep 15; idle
+mark masque
+sleep 8; combine 8 11; sleep 6; right; sleep 2; click 362 40; sleep 7
+mark rubis
+act 1 4; sleep 14; idle
+sleep 4; act 6 4; sleep 16; idle
+move 40 400; sleep 20; click 900 600; sleep 55
+move 40 400; sleep 6; right; sleep 3
+click 1000 650; sleep 12; idle
+click 1000 650; sleep 12; idle
+move 700 600; sleep 3; use 12 10; sleep 110
+mark laser
+# coffee
+act 1 4; sleep 16; idle
+sleep 6; act 9 4; sleep 20; idle
+sleep 8; act 15 4; sleep 20; idle
+sleep 6; act 4 1; sleep 16; idle
+mark grains
+act 1 4; sleep 20; idle
+sleep 8; use 14 14; sleep 30; idle; right; sleep 3
+sleep 5; act 13 4; sleep 20; idle
+sleep 8; act 6 4; sleep 18; idle
+sleep 10; use 14 4; sleep 45; idle; right; sleep 3
+mark moulu
+act 1 4; sleep 16; idle
+sleep 6; act 9 4; sleep 20; idle
+sleep 8; use 14 14; sleep 35; talk; idle; right; sleep 3
+sleep 5; act 13 4; sleep 20; idle
+sleep 8; click 60 480; sleep 14; idle
+act 5 1; sleep 16; idle
+act 5 2; sleep 16; idle
+sleep 5; combine 14 19; sleep 6; right; sleep 2; click 362 40; sleep 4
+mark paquet
+click 990 330; sleep 14; idle
+act 9 4; sleep 22; idle
+sleep 8; use 19 14; sleep 40; talk; idle; right; sleep 3
+mark machine
+sleep 5; act 2 2; sleep 25; idle
+mark tasse
+click 900 340; sleep 14; idle
+act 6 4; sleep 20; idle
+sleep 12; click 1000 650; sleep 14; idle
+click 900 600; sleep 12; idle
+use 15 3; sleep 90; idle; right; sleep 3
+mark restaure
+# the end of the chapter plays by itself in the analysis lab
+sleep 30; act 1 4; sleep 18; idle
+sleep 6; act 7 4; sleep 20; idle
+sleep 120
+mark scanner
+sleep 300
+mark chapitre3

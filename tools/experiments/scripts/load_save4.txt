@@ -1,0 +1,4 @@
+# Fast start (~16 s): ESC -> menu, CHARGER, slot 4 (SAVEGAME.004 = hospital room at t=571.4 s of recordings/chapitre1, hero (1075,599) head 4, cam 496). Pair with: python -I tools/replay_gen.py chapitre1 571.4 T_END --room 2020
+8 key 27
+12 click 189 347
+16 click 477 310

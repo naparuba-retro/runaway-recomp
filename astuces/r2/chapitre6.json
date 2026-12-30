@@ -1,0 +1,107 @@
+{
+  "jeu": "runaway2",
+  "chapitre": 6,
+  "etapes": [
+    {
+      "id": "fers",
+      "apres": [],
+      "fait": {
+        "un": [
+          "c6_objet1",
+          "c6_objet10"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "tresor",
+      "apres": [
+        "fers"
+      ],
+      "fait": {
+        "un": [
+          "c6_objet8",
+          "c6_objet9"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "c6_objet7"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "pirate",
+      "apres": [
+        "tresor"
+      ],
+      "fait": {
+        "un": [
+          "c6_objet11",
+          "c6_objet12"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "pirate"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    }
+  ]
+}

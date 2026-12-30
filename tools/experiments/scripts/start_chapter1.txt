@@ -1,0 +1,2 @@
+# Fast start chapter 1 (~21 s): click the left chapter thumbnail on the title screen (game coords 1024x768). Intro cutscene follows (state 2000 -> 2020).
+21 click 400 435

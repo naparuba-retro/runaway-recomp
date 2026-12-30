@@ -1,0 +1,27 @@
+{
+  "materiel": {
+    "titre": "Réunir le matériel",
+    "indice": "Les conduits mènent à la morgue, et au-delà à une piscine vide.",
+    "piste": "Sortir de la piscine demande un trampoline.",
+    "reponse": {
+      "1": "Prenez le stylo en parlant à Gabbo du tatouage.",
+      "2": "À la morgue : bol, pompe et menottes.",
+      "3": "Dans la piscine : tuyau et forceps, puis la barre de fer dans le deuxième trou.",
+      "4": "Décollez le meuble avec la barre et fixez le tuyau."
+    }
+  },
+  "fin": {
+    "titre": "Faire de Kurgan un Brian, puis partir",
+    "indice": "Consultez le mannequin de l'inventaire : cinq retouches, puis une évasion.",
+    "piste": "Café de Bennett, photocopieuse, incinérateur, grille.",
+    "reponse": {
+      "1": "Pompe et tube : videz le café de Bennett pour échanger les dossiers.",
+      "2": "Coupez l'ongle au couteau.",
+      "3": "Photocopiez vos fesses et recopiez le tatouage.",
+      "4": "Bol et bougies à l'incinérateur, puis épilez.",
+      "5": "Barre de fer sur la trappe devant le corps.",
+      "6": "Menottes et barre sur la grille, forceps sur le câble.",
+      "7": "Questionnez le docteur Reboot (« …morts », « …d'un choc électrique violent »), puis échangez les jetons contre le taser d'Ernie."
+    }
+  }
+}

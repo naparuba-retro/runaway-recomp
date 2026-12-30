@@ -1,0 +1,61 @@
+{
+  "cabine": {
+    "titre": "Fouiller l'hydravion",
+    "indice": "Un naufragé ne laisse rien traîner d'utile.",
+    "piste": "La cabine, le poste de pilotage, les vide-poches et la boîte à gants.",
+    "reponse": {
+      "1": "Ramassez le morceau de verre près de la porte, puis un petit chien Cabote dans les cartons.",
+      "2": "Ramassez la pince à cheveux près du placard d'urgence.",
+      "3": "Dans le poste de pilotage : la loupe, puis les jumelles et le whisky."
+    }
+  },
+  "trappe": {
+    "titre": "Ouvrir la trappe du nez",
+    "indice": "Un levier du tableau de bord ouvre quelque chose dehors.",
+    "piste": "Il se referme : il faut le bloquer.",
+    "reponse": {
+      "1": "Tirez le petit levier de gauche.",
+      "2": "Coincez-le avec la pince à cheveux.",
+      "3": "Sortez fouiller la trappe et le cockpit."
+    }
+  },
+  "sacoche": {
+    "titre": "Faire tomber ce qui est dans l'arbre",
+    "indice": "Ce que vous voyez à la cime est trop haut pour vos bras.",
+    "piste": "Les lunettes d'Otto, dans le marais, ont un élastique.",
+    "reponse": {
+      "1": "Regardez la cime avec les jumelles.",
+      "2": "Essayez de prendre les lunettes dans le marais.",
+      "3": "Avec le verre sur la branche et les lunettes, faites un lance-pierre.",
+      "4": "Tirez sur la cime et ramassez la sacoche et la clé."
+    }
+  },
+  "placard": {
+    "titre": "Ouvrir le placard d'urgence",
+    "indice": "La clé est cassée. Le soleil est fort.",
+    "piste": "Une loupe tenue par la manivelle peut ressouder. La clé rentre mal : limez-la.",
+    "reponse": {
+      "1": "Combinez la loupe et la manivelle, posez le tout dans un rayon de soleil, puis placez-y la clé.",
+      "2": "Essayez la clé sur le placard, puis limez-la avec le verre.",
+      "3": "Ouvrez et prenez les raquettes."
+    }
+  },
+  "lemurien": {
+    "titre": "Passer le gardien du rocher",
+    "indice": "Le rocher glisse, et son habitant n'aime pas les visites.",
+    "piste": "D'abord de quoi ne plus glisser, ensuite de quoi l'attirer en bas.",
+    "reponse": {
+      "1": "Essayez de grimper, puis prenez le spray dans la trappe et vaporisez le rocher.",
+      "2": "Remplissez le petit chien avec le bidon d'eau et posez-le là où se tenait le lémurien.",
+      "3": "Recommencez avec un autre petit chien et le whisky, et ramassez le lémurien."
+    }
+  },
+  "fin": {
+    "titre": "Quitter la jungle",
+    "indice": "La corniche mène à un pont fragile.",
+    "piste": "Il faut répartir votre poids.",
+    "reponse": {
+      "1": "Grimpez, chaussez les raquettes et traversez."
+    }
+  }
+}

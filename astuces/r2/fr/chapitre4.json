@@ -1,0 +1,80 @@
+{
+  "refuge": {
+    "titre": "Équiper le refuge et sortir",
+    "indice": "Buffet, cheminée, porte : tout se ramasse.",
+    "piste": "Dehors, ne ratez pas le jerrican.",
+    "reponse": {
+      "1": "Prenez le couteau, la burette et une bûche.",
+      "2": "Parlez à Joshua.",
+      "3": "Prenez le jerrican près de la porte."
+    }
+  },
+  "ben": {
+    "titre": "Faire connaissance avec Ben",
+    "indice": "Cet homme sait beaucoup de choses sur les ours.",
+    "piste": "Épuisez tout, et regardez à côté de lui.",
+    "reponse": {
+      "1": "Épuisez la conversation avec Ben.",
+      "2": "Prenez une feuille de la plante à sa droite."
+    }
+  },
+  "cabane": {
+    "titre": "Visiter la cabane de Ben",
+    "indice": "Une cabane pleine d'outils.",
+    "piste": "Intérieur puis terrasse.",
+    "reponse": {
+      "1": "Prenez tronçonneuse, crosse, tapis et fiole.",
+      "2": "Jouez de la guitare, allumez la lampe de la terrasse et prenez le tube."
+    }
+  },
+  "elan": {
+    "titre": "Se procurer une tête",
+    "indice": "Il manque une tête à la tenue de Ben. Il y en a une sur un panneau.",
+    "piste": "La tronçonneuse est à sec : siphonnez.",
+    "reponse": {
+      "1": "Siphonnez le pick-up avec le jerrican.",
+      "2": "Burette sur jerrican, puis jerrican sur tronçonneuse.",
+      "3": "Décapitez l'élan, puis travaillez-le au couteau."
+    }
+  },
+  "sifflet": {
+    "titre": "Faire venir Archibald",
+    "indice": "Parlez cuisine japonaise, et la conversation mènera à une guitare.",
+    "piste": "Joshua, puis Ben, un trou dans la glace, puis l'instrument.",
+    "reponse": {
+      "1": "Parlez à Joshua de Trantor, du saumon puis des sushi.",
+      "2": "Faites parler Ben d'Archibald et de la guitare.",
+      "3": "Percez la glace, puis allez prendre la guitare chez Ben."
+    }
+  },
+  "flacons": {
+    "titre": "Éloigner Ben et lui échanger ses essences",
+    "indice": "Offrez-lui une belle tête bien blanche.",
+    "piste": "De l'eau de javel, sur la terrasse.",
+    "reponse": {
+      "1": "Fabriquez des baguettes avec la bûche.",
+      "2": "Prenez l'eau de javel et blanchissez la tête.",
+      "3": "Donnez la tête à Ben, échangez les flacons, renvoyez-le."
+    }
+  },
+  "peche": {
+    "titre": "Pêcher le dîner",
+    "indice": "Une canne improvisée : la crosse.",
+    "piste": "Il lui faut une patte.",
+    "reponse": {
+      "1": "Prenez la patte d'ours à la rivière, avec la crosse.",
+      "2": "Équipez la crosse de la patte et pêchez.",
+      "3": "Sifflez Archie et dites-lui où livrer."
+    }
+  },
+  "fin": {
+    "titre": "Démarrer le pick-up",
+    "indice": "La portière, le treuil, et surtout le moteur.",
+    "piste": "Il manque une bougie : la tronçonneuse en a une.",
+    "reponse": {
+      "1": "Ouvrez le capot et bloquez-le avec la crosse.",
+      "2": "Au couteau, sortez la bougie de la tronçonneuse et montez-la.",
+      "3": "Prenez la portière."
+    }
+  }
+}

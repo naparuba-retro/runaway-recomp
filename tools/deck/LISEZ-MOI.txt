@@ -1,0 +1,55 @@
+RUNAWAY - ESSAI SUR STEAM DECK
+==============================
+
+But : savoir (1) ce que le Deck envoie à un programme quand on touche l'écran,
+      et (2) si le portage démarre sous Proton. Compte 15 minutes, hors copie.
+
+1. Copier le jeu
+   Copie sur le Deck tout le dossier « Runaway - A Road Adventure » de ton PC
+   (clé USB ou réseau). Le sous-dossier « extracted » est inutile.
+
+2. Ajouter l'essai
+   Copie les fichiers de ce dossier DANS le dossier du jeu, sur le Deck,
+   en remplaçant ceux qui existent déjà.
+
+3. Déclarer les deux programmes (en mode Bureau)
+   Steam > Jeux > Ajouter un jeu non Steam > Parcourir (afficher tous les fichiers) :
+     essai_toucher.exe
+     essai_portage.exe
+   Pour chacun : Propriétés > Compatibilité > forcer un outil Proton (le plus récent).
+   Reviens ensuite en mode Jeu.
+
+4. Essai du toucher : lance essai_toucher
+   - touche brièvement, 3 fois ;
+   - maintiens le doigt 2 secondes sans bouger ;
+   - glisse lentement d'un bord à l'autre ;
+   - touche deux fois vite au même endroit ;
+   - note ce que tu vois, puis touche QUITTER.
+   Si rien ne réagit : prends une photo, puis bouton STEAM > Quitter le jeu.
+   Dans ce cas, essaie aussi : réglages de la manette > disposition « souris et clavier ».
+
+5. Essai du portage : lance essai_portage
+   - le jeu doit s'ouvrir sur les logos puis le menu ;
+   - lance une partie et touche quelques objets ;
+   - quitte par le menu du jeu (ou bouton STEAM > Quitter le jeu).
+   Note : l'image, le son, les vidéos, et si le toucher agit au bon endroit.
+
+6. Me rapporter
+   Les deux fichiers essai_toucher.log et essai_portage.log (dans le dossier du jeu),
+   et ce que tu as vu.
+
+Tes sauvegardes du PC ne sont pas touchées : tout se passe sur la copie du Deck.
+
+ESSAI DU TACTILE SOUS WINDOWS
+-----------------------------
+Dans le dossier du jeu, double-clique essai_tactile.bat. La souris joue le doigt :
+bouton gauche enfonce = doigt pose (un cercle le montre), sans bouton rien ne bouge.
+  - clic bref : Brian y va, ou fait l'action habituelle de l'objet ;
+  - double clic sur une sortie : sortie immediate ;
+  - maintien sur un objet : les etiquettes ; glisse sur l'une et relache ;
+  - relache ailleurs : rien ;
+  - le sac et les options : les icones de la barre du haut du jeu (toucher la bande noire du haut) ;
+  - dans le sac : clic bref = action habituelle, maintien = deux etiquettes a droite ;
+  - glisser un objet du sac : sur un autre objet pour les combiner, ou hors de la grille
+    pour le porter dans le decor (relacher sur une cible l'utilise, dans le vide le range).
+Le journal est essai_portage.log. Sur le Deck, essai_portage active le tactile tout seul.

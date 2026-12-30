@@ -1,0 +1,36 @@
+# runaway-recomp
+
+Native, touch-friendly rebuilds of Pendulo Studios' three *Runaway* adventure games, with a built-in hint notebook, made from **your own**
+installed copy of each game. Windows, and Steam Deck through Proton.
+
+| Game | How it is rebuilt | Build time | State |
+|---|---|---|---|
+| Runaway: A Road Adventure | decompiled with Ghidra on your PC, then recompiled | about 20 minutes the first time | finished end to end; touch works on the Steam Deck |
+| Runaway 2: The Dream of the Turtle | static translation of the program | a few minutes | finished end to end on PC; does not start under Proton yet |
+| Runaway 3: A Twist of Fate | static translation of the program | a few minutes | trial version: unexplained block in chapter 4 (pool); touch and Deck untested |
+
+## Use
+
+1. Install the games (GOG releases; developed and tested with the French ones).
+2. Run `start.bat`. A local web page opens: point it at each game folder and click build, then install.
+
+Nothing is installed on the system. The builder downloads what it needs (Python, Java, Ghidra, the Microsoft C++ compiler, a DirectX
+library) from their official sites into its own folder, under their respective licences; about 15 GB of free space is recommended.
+
+## What is in this repository
+
+No game program, data, video or decompiled listing: those are read from your installed copy when you build. The one exception is
+`fixes/`, the publisher's own data fix for a crash in chapter 6 of the French Runaway 2, applied by the builder to that exact broken file.
+
+| Folder | Content |
+|---|---|
+| `app/`, `games/`, `start.bat` | the builder |
+| `ghidra/`, `gen/`, `native/`, `seed/`, `src/` | Runaway 1 (and the shared Ghidra route): export scripts, generators, hand-written replacements, touch layer, address tables |
+| `lift/`, `r3/` | Runaway 2 and 3: translators and runtime |
+| `carnet/`, `astuces/` | the hint notebook and its texts |
+| `tools/`, `docs/` | development and test tools, notes (partly in French, some describe earlier stages) |
+
+## Legal
+
+Unofficial fan project, not affiliated with or endorsed by Pendulo Studios or the publishers. *Runaway* and its content belong to their owners.
+You need to own the games. The licence in `LICENSE` covers this project's own code and texts, not anything belonging to the games.

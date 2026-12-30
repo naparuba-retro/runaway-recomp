@@ -1,0 +1,249 @@
+{
+  "jeu": "runaway1",
+  "chapitre": 4,
+  "etapes": [
+    {
+      "id": "douglasville",
+      "apres": [],
+      "fait": {
+        "un": [
+          "c4_objet32",
+          "c4_objet46",
+          "c4_objet28"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2",
+          "fait": {
+            "un": [
+              "c4_objet32",
+              "c4_objet46"
+            ]
+          }
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        }
+      ]
+    },
+    {
+      "id": "joshua_cle",
+      "apres": [
+        "douglasville"
+      ],
+      "fait": {
+        "un": [
+          "c4_objet10",
+          "c4_objet12",
+          "c4_objet45",
+          "c4_objet13",
+          "c4_objet18"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        }
+      ]
+    },
+    {
+      "id": "oeuvre",
+      "apres": [
+        "joshua_cle"
+      ],
+      "fait": {
+        "un": [
+          "c4_objet12",
+          "c4_objet45",
+          "c4_objet13",
+          "c4_objet18"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "essence",
+      "apres": [
+        "oeuvre"
+      ],
+      "fait": {
+        "un": [
+          "c4_objet45",
+          "c4_objet13",
+          "c4_objet18"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "joshua",
+      "apres": [
+        "essence"
+      ],
+      "fait": {
+        "un": [
+          "c4_objet13",
+          "c4_objet18",
+          "c4_objet19"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3",
+          "fait": "c4_objet13"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "cellule",
+      "apres": [
+        "joshua"
+      ],
+      "fait": {
+        "un": [
+          "c4_objet9",
+          "c4_objet8",
+          "c4_objet7",
+          "c4_objet17"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8",
+          "fait": {
+            "un": [
+              "c4_objet9",
+              "c4_objet8"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "coffre",
+      "apres": [
+        "cellule"
+      ],
+      "fait": "c4_objet17",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "apres": [
+        "coffre"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        }
+      ]
+    }
+  ]
+}

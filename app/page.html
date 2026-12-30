@@ -1,0 +1,136 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Runaway Builder</title>
+<style>
+:root{--acc:#f59e0b;--glass:rgba(16,18,24,.72);--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 'Segoe UI',system-ui,sans-serif;color:#eceff4;background:#0b0c10;min-height:100vh}
+#bg{position:fixed;inset:0;background-size:cover;background-position:center top;filter:saturate(1.1);transition:background-image .6s}
+#bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,9,12,.55) 0%,rgba(8,9,12,.82) 45%,#0b0c10 100%)}
+.wrap{position:relative;max-width:1080px;margin:0 auto;padding:26px 24px 60px}
+h1{margin:0;font-size:13px;letter-spacing:.35em;text-transform:uppercase;color:var(--acc);font-weight:600}
+.sub{color:#aab2c0;font-size:13px;margin:4px 0 22px}
+.games{display:flex;gap:16px;margin-bottom:22px}
+.g{position:relative;flex:1;aspect-ratio:16/9;border-radius:12px;overflow:hidden;cursor:pointer;border:2px solid transparent;background:#14161c center/cover;transition:.2s;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+.g:hover{transform:translateY(-2px)}
+.g.sel{border-color:var(--acc);box-shadow:0 0 0 3px rgba(245,158,11,.25),0 8px 28px rgba(0,0,0,.6)}
+.g.off{filter:grayscale(1) brightness(.55);cursor:default}.g.off:hover{transform:none}
+.g .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:600;font-size:13px}
+.g .tag{position:absolute;top:10px;right:10px;background:var(--acc);color:#1b1200;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;letter-spacing:.05em}
+.g.off .tag{background:#cbd2dd}
+.steps{display:flex;gap:0;margin:6px 0 18px}
+.st{flex:1;text-align:center;font-size:13px;color:#8d96a6;position:relative;padding-top:34px}
+.st:before{content:attr(data-n);position:absolute;top:0;left:50%;transform:translateX(-50%);width:28px;height:28px;border-radius:50%;background:#262a34;border:2px solid #3a4050;display:grid;place-items:center;font-weight:700;color:#cbd2dd}
+.st:after{content:"";position:absolute;top:13px;left:calc(50% + 18px);right:calc(-50% + 18px);height:2px;background:#2d3340}
+.st:last-child:after{display:none}
+.st.done:before{background:#16a34a;border-color:#16a34a;content:"✓";color:#fff}.st.done{color:#86efac}
+.st.cur:before{background:var(--acc);border-color:var(--acc);color:#1b1200}.st.cur{color:#fde68a}
+.cols{display:grid;grid-template-columns:1fr 300px;gap:18px}
+@media(max-width:900px){.cols{grid-template-columns:1fr}.shots{display:none}}
+.card{background:var(--glass);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:14px}
+.card h2{margin:0 0 10px;font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px}
+.card h2 i{font-style:normal;width:22px;height:22px;border-radius:50%;background:var(--acc);color:#1b1200;display:grid;place-items:center;font-size:12px;font-weight:700}
+input[type=text]{width:100%;padding:10px 12px;background:rgba(0,0,0,.45);color:#eceff4;border:1px solid var(--line);border-radius:8px;font-size:14px}
+button{padding:9px 18px;border:0;border-radius:8px;background:var(--acc);color:#1b1200;font-weight:700;font-size:14px;cursor:pointer;margin:8px 8px 0 0}
+button.sec{background:rgba(255,255,255,.12);color:#eceff4;font-weight:600}button:disabled{opacity:.4;cursor:default}
+.ok{color:#86efac}.ko{color:#fca5a5}.dim{color:#9aa3b2}
+ul{list-style:none;margin:8px 0 0;padding:0}li{margin:4px 0}
+pre{background:rgba(0,0,0,.5);padding:10px;border-radius:8px;max-height:220px;overflow:auto;font-size:12.5px;white-space:pre-wrap;margin:10px 0 0;color:#cbd2dd}
+.bar{height:8px;background:rgba(255,255,255,.1);border-radius:99px;overflow:hidden;margin-top:10px}.bar>div{height:100%;background:linear-gradient(90deg,#f59e0b,#fbbf24);width:0;transition:width .6s}
+.shots img{width:100%;border-radius:10px;margin-bottom:12px;display:block;box-shadow:0 6px 20px rgba(0,0,0,.5);border:1px solid var(--line)}
+a{color:#fbbf24}
+</style></head><body>
+<div id="bg"></div>
+<div class="wrap">
+<h1>Runaway Builder</h1><div class="sub">Reconstruit le jeu sur votre PC à partir de votre copie GOG — tout reste dans le dossier de l'appli.</div>
+<div class="games" id="games"></div>
+<div class="steps"><div class="st" data-n="1" id="s1">Votre jeu</div><div class="st" data-n="2" id="s2">Outils</div><div class="st" data-n="3" id="s3">Construire</div><div class="st" data-n="4" id="s4">Résultat</div><div class="st" data-n="5" id="s5">Jouer</div></div>
+<div class="cols"><div>
+<div class="card"><h2><i>1</i>Votre jeu (copie GOG)</h2>
+ <input type="text" id="folder" placeholder="Dossier d'installation du jeu, ex. C:\GOG Games\Runaway">
+ <div id="cands" class="dim" style="margin-top:8px"></div>
+ <button class="sec" onclick="browse()">Parcourir…</button><button onclick="verify()">Vérifier</button><ul id="checks"></ul></div>
+<div class="card"><h2><i>2</i>Outils <span class="dim" style="font-weight:400;font-size:12.5px">téléchargés dans le dossier de l'appli</span></h2><ul id="tools"></ul>
+ <button id="bTools" onclick="getTools()">Télécharger les outils</button><span id="toolsMsg" class="dim"></span>
+ <div class="dim" style="margin-top:8px;font-size:13px"><span id="toolsize">Environ 2 à 3 Go.</span> Aucun programme n'est installé sur votre ordinateur. « Tout construire » les télécharge aussi si besoin.</div></div>
+<div class="card"><h2><i>3</i>Construire</h2>
+ <div class="dim" style="font-size:13px">Première fois : <span id="eta">environ 45 minutes</span>. On peut fermer et reprendre : les étapes finies sont conservées.</div>
+ <button id="go" onclick="go()">Tout construire</button><span id="running" class="dim"></span>
+ <div class="bar"><div id="prog"></div></div><pre id="log">—</pre></div>
+<div class="card"><h2><i>4</i>Résultat</h2><div id="result" class="dim">Pas encore construit.</div>
+ <button class="sec" onclick="op('out')">Ouvrir le dossier du résultat</button><button class="sec" onclick="op('logs')">Ouvrir les journaux</button></div>
+<div class="card"><h2><i>5</i>Jouer</h2>
+ <div style="font-weight:600">Sur ce PC</div>
+ <div class="dim" style="font-size:13px">Copie la version construite à côté de <b class="gexe">Runaway.exe</b> dans le dossier du jeu (une ancienne version différente est gardée en <b>.bak</b>), puis la lance.</div>
+ <button id="bInstall" onclick="doInstall()">Installer</button><button id="bPlay" onclick="doPlay()">Lancer le jeu</button><span id="playing" class="dim"></span>
+ <div style="font-weight:600;margin-top:16px">Sur le Steam Deck <span class="dim" style="font-weight:400">(tactile géré automatiquement en mode Jeu)</span></div>
+ <div class="dim" style="font-size:13px">Prépare un dossier à copier sur le Deck (clé USB, disque ou dossier réseau), avec un guide pas à pas.</div>
+ <input type="text" id="dest" placeholder="Où copier ? ex. E:\ (clé USB) ou un dossier" style="margin-top:8px">
+ <label class="dim" style="display:block;margin-top:6px;font-size:13px"><input type="checkbox" id="full"> Copier aussi tout le jeu (environ 2,5 Go) : à cocher si le Deck n'a pas encore le jeu</label>
+ <button class="sec" onclick="browseDest()">Parcourir…</button><button id="bDeck" onclick="doDeck()">Copier pour le Deck</button>
+ 
+ <div style="font-weight:600;margin-top:16px">Ou envoyer directement sur le Deck (SSH)</div>
+ <div class="dim" style="font-size:13px">Sur le Deck, SSH doit être activé. L'appli se connecte, regarde si le dossier existe, puis copie. Le mot de passe n'est ni enregistré ni écrit.</div>
+ <div style="display:grid;grid-template-columns:1fr 120px;gap:8px;margin-top:8px"><input type="text" id="sHost" placeholder="Adresse du Deck (ex. steamdeck ou 192.168.1.20)"><input type="text" id="sUser" value="deck"></div>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px"><input type="password" id="sPass" placeholder="Mot de passe (ou phrase de la clé)" style="width:100%;padding:10px 12px;background:rgba(0,0,0,.45);color:#eceff4;border:1px solid var(--line);border-radius:8px"><input type="text" id="sKey" placeholder="Ou chemin de la clé SSH (facultatif)"></div>
+ <input type="text" id="sDir" value="~/Games/Runaway - A Road Adventure" style="margin-top:8px">
+ <label class="dim" style="display:block;margin-top:6px;font-size:13px"><input type="checkbox" id="sFull"> Envoyer aussi tout le jeu (si le dossier n'existe pas encore)</label>
+ <button class="sec" onclick="sshTest()">Tester la connexion</button><button id="bSsh" onclick="sshSend()">Envoyer sur le Deck</button>
+ <div id="sInfo" class="dim" style="font-size:13px;margin-top:6px"></div>
+ <div class="dim" style="font-size:12.5px;margin-top:8px">Sur le Deck : le doigt ne marche qu'en <b>mode Jeu</b> ; ajoutez <b class="gout">runaway_native.exe</b> comme jeu non-Steam avec Proton (le guide l'explique).</div></div>
+</div><div class="shots" id="shots"></div></div>
+</div>
+<script>
+const T='__TOKEN__';
+const api=(p,b)=>fetch(p,{method:b?'POST':'GET',headers:{'X-Token':T},body:b?JSON.stringify(b):undefined}).then(r=>r.json());
+let S=null,verified=false,cur='runaway1',vok={},auto=false;
+const f=()=>document.getElementById('folder').value.trim();
+function pick(id){if(!S.games[id].available)return;cur=id;verified=false;document.getElementById('checks').innerHTML='';const st=S.state[id];document.getElementById('folder').value=(st&&st.folder)||'';draw()}
+async function browse(){const r=await api('/api/browse',{});if(r.folder)document.getElementById('folder').value=r.folder;verify()}
+async function verify(){if(!f()){document.getElementById('checks').innerHTML='<li class="ko">✘ Indiquez le dossier du jeu (ou cliquez sur « Parcourir… »)</li>';return}
+ const r=await api('/api/verify',{game:cur,folder:f()});verified=r.ok;vok[cur]=r.ok;
+ document.getElementById('checks').innerHTML=r.checks.map(c=>`<li class="${c[1]?'ok':'ko'}">${c[1]?'✔':'✘'} ${c[0]} — ${c[2]}</li>`).join('');draw()}
+async function go(){if(!verified)await verify();if(!verified){alert('Le jeu n\'est pas valide.');return}
+ const r=await api('/api/start',{game:cur,folder:f()});if(!r.started)alert('Une construction est déjà en cours.')}
+async function doInstall(){const r=await api('/api/install',{game:cur,folder:f()});if(r.ok===false)alert(r.error);tick()}
+async function doPlay(){const r=await api('/api/launch',{game:cur,folder:f()});if(r.ok===false)alert(r.error);tick()}
+async function browseDest(){const r=await api('/api/browse',{});if(r.folder)document.getElementById('dest').value=r.folder}
+async function doDeck(){const d=document.getElementById('dest').value.trim();if(!d){alert('Choisissez la destination.');return}
+ const r=await api('/api/deckcopy',{game:cur,folder:f(),dest:d,full:document.getElementById('full').checked});if(r.ok===false)alert(r.error)}
+const sv=()=>({host:document.getElementById('sHost').value,user:document.getElementById('sUser').value,password:document.getElementById('sPass').value,key:document.getElementById('sKey').value,dir:document.getElementById('sDir').value});
+async function sshTest(){const el=document.getElementById('sInfo');el.className='dim';el.textContent='Connexion...';const r=await api('/api/ssh/test',sv());
+ if(!r.ok){el.className='ko';el.textContent='Échec : '+r.error;return}
+ const i=r.info,o=[];o.push(i.exists?(i.has_game?'<span class="ok">✔ Dossier trouvé avec le jeu</span>':'<span class="ko">Le dossier existe mais '+S.games[cur].exe+' n\'y est pas</span>'):'Le dossier n\'existe pas : cochez « tout le jeu » pour le créer');
+ if(i.has_native.length)o.push('Déjà présent : '+i.has_native.join(', ')+' (sera sauvegardé en .bak)');if(i.dgvoodoo.length)o.push('<span class="ko">Fichiers dgVoodoo présents : '+i.dgvoodoo.join(', ')+' (renommés en .off à l\'envoi)</span>');
+ if(i.free_gb!=null)o.push('Place libre : '+i.free_gb+' Go');el.className='dim';el.innerHTML=i.path+'<br>'+o.join('<br>')}
+async function sshSend(){const v=sv();if(!v.host){alert('Adresse du Deck ?');return}
+ if(!confirm('Envoyer la version tactile dans '+v.dir+' sur '+v.host+' ?\nLes fichiers différents déjà présents sont gardés en .bak.'))return;
+ const r=await api('/api/ssh/send',{...v,game:cur,folder:f(),full:document.getElementById('sFull').checked,dgv:true});if(r.ok===false)alert(r.error)}
+async function getTools(){const r=await api('/api/start',{game:cur,folder:f()||'-',steps:['tools']});if(!r.started)alert('Une opération est déjà en cours.')}
+function op(w){api('/api/open',{game:cur,what:w})}
+function draw(){const G=S.games,a=id=>'/art/'+G[id].gog_id+'/';
+ document.getElementById('bg').style.backgroundImage=`url(${a(cur)}background.jpg)`;
+ document.getElementById('games').innerHTML=Object.keys(G).map(id=>`<div class="g ${id==cur?'sel':''} ${G[id].available?'':'off'}" style="background-image:url(${a(id)}logo.jpg)" onclick="pick('${id}')"><span class="tag">${G[id].available?(S.built[id]?'CONSTRUIT':'PRÊT'):'BIENTÔT'}</span><div class="cap">${G[id].name}</div></div>`).join('');
+ document.getElementById('shots').innerHTML=[0,1,2].map(i=>`<img src="${a(cur)}shot${i}.jpg" onerror="this.remove()">`).join('')}
+async function tick(){S=await api('/api/state');
+ if(!document.getElementById('games').innerHTML){const st=S.state[cur];if(st&&st.folder)document.getElementById('folder').value=st.folder}
+ draw();
+ if(!auto&&!f()&&S.candidates.length){auto=true;const c=S.candidates.find(x=>x[0]===cur)||S.candidates[0];cur=c[0];document.getElementById('folder').value=c[1];verify()}
+ document.getElementById('cands').innerHTML=S.candidates.length?'Trouvé sur ce PC : '+S.candidates.map(c=>`<a href="#" onclick="cur='${c[0]}';document.getElementById('folder').value='${c[1].replace(/\\/g,'/')}';verify();return false">${c[1]}</a>`).join(' · '):'';
+ const cg=S.games[cur]||{},lift=cg.method==='lift',L=lift?{python:'Python (embarqué, avec les bibliothèques de traduction)',msvc:'Compilateur C (MSVC + SDK Windows)'}:{python:'Python (embarqué)',jdk:'Java 21',ghidra:'Ghidra 12.1.3 (analyse du programme)',msvc:'Compilateur C (MSVC + SDK Windows)'};
+ document.getElementById('toolsize').textContent=lift?'Le programme est traduit directement, sans Java ni Ghidra : bien moins à télécharger.':'Environ 2 à 3 Go.';document.getElementById('eta').textContent=lift?'quelques minutes':'environ 45 minutes';
+ document.querySelectorAll('.gexe').forEach(e=>e.textContent=cg.exe||'Runaway.exe');document.querySelectorAll('.gout').forEach(e=>e.textContent=(cg.outputs||['runaway_native.exe'])[0]);
+ document.getElementById('tools').innerHTML=Object.entries(L).map(([k,v])=>`<li class="${S.tools[k]?'ok':'dim'}">${S.tools[k]?'✔ prêt':'○ à télécharger'} — ${v}</li>`).join('');
+ const run=S.running&&S.running!=='error';document.getElementById('go').disabled=run;const allT=Object.keys(L).every(k=>S.tools[k]);document.getElementById('bTools').disabled=run||allT;document.getElementById('toolsMsg').textContent=allT?' Tout est prêt.':(run&&S.running==='tools'?' Téléchargement en cours…':'');
+ document.getElementById('running').textContent=run?'En cours : '+S.running:(S.running==='error'?'Arrêté sur une erreur (voir le journal). Relancez : on reprend où ça s\'est arrêté.':'');
+ const nt=Object.keys(L).filter(k=>S.tools[k]).length,nL=Object.keys(L).length,gh=Object.keys((S.state[cur]||{}).ghidra||{}).length;
+ const pct=S.built[cur]?100:Math.round((nt*5+gh*5+(S.running==='build'?15:0))/ (lift?nL*5+15:4*5+8*5+15+0.0001)*100*0.9);
+ document.getElementById('prog').style.width=Math.min(pct,100)+'%';
+ document.getElementById('log').textContent=S.log.join('\n')||'—';
+ document.getElementById('result').innerHTML=S.built[cur]?'<span class="ok">✔ Construit.</span> Version Windows : copiez <b>'+(cg.outputs||[]).join('</b> et <b>')+'</b> à côté de '+cg.exe+'. Version Steam Deck : voir LISEZ-MOI.txt dans le dossier du résultat.':'Pas encore construit.';
+ if(cg.note){const n=document.createElement('div');n.className='ko';n.textContent=cg.note;document.getElementById('result').appendChild(n)}
+ const ok=!!vok[cur],tl=nt==nL,bd=!!S.built[cur];
+ const setS=(id,c)=>document.getElementById(id).className='st '+c;
+ setS('s1',ok?'done':'cur');setS('s2',tl?'done':(ok?'cur':''));setS('s3',bd?'done':(tl&&ok?'cur':''));setS('s4',bd?'done':'');setS('s5',bd?'cur':'');
+ const b=!!S.built[cur];['bInstall','bPlay','bDeck','bSsh'].forEach(i=>document.getElementById(i).disabled=!b||((i==='bDeck'||i==='bSsh')&&(S.running==='copy'||S.running==='ssh')));
+ document.getElementById('playing').textContent=S.playing?'Le jeu tourne.':''}
+setInterval(tick,2000);tick();
+</script></body></html>

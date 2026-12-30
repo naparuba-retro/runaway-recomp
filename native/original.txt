@@ -1,0 +1,6 @@
+# functions kept as original machine code (bisected: the recompiled speech functions lose the text layout; sound engine needs the original)
+# pow() with its arguments left on the x87 stack (options screen hover): the decompiler loses them
+# local arrays on the stack the decompiler split into unrelated variables (reads through &stack0x...): frame tables of scene animations
+# sound start-up: creates the DirectSound buffers; the decompiler loses the arguments (effects were silent with a hand-written stand-in)
+# speech of a third voice: recompiled, the scene after the trapdoor (chapter 3) never ended its line and read the voice file on and on
+

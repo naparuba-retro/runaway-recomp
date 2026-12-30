@@ -1,0 +1,107 @@
+{
+  "bar": {
+    "titre": "Faire le tour de la plage",
+    "indice": "Commencez par le carnet de Leslie et le militaire, puis le bar.",
+    "piste": "Deux objets attendent autour du comptoir.",
+    "reponse": {
+      "1": "Lisez l'agenda de Leslie et parlez au colonel.",
+      "2": "Épuisez la conversation avec Lokelani.",
+      "3": "Prenez l'ardoise et l'étui à cigare."
+    }
+  },
+  "jeton": {
+    "titre": "Obtenir un jeton",
+    "indice": "La cabine photo ne marche qu'avec un jeton. Sous la plate-forme, il fait trop noir pour vous.",
+    "piste": "Votre petit compagnon peut y aller, mais il a ses tarifs.",
+    "reponse": {
+      "1": "Parlez au moine et regardez la cabine photo, derrière et dessous.",
+      "2": "Mettez le lémurien sous la plate-forme.",
+      "3": "Au bar, répondez sur les ex de Lokelani : Milo, Lopati, Tiru, Russell.",
+      "4": "Portez la bière au lémurien."
+    }
+  },
+  "joshua": {
+    "titre": "Démasquer le moine",
+    "indice": "Il lui faut une craie, et il n'y en a pas : fabriquez-en une.",
+    "piste": "Résine de palmier et talc. Puis mettez-le en confiance.",
+    "reponse": {
+      "1": "Prenez la corde et le talc à la hutte de Knife.",
+      "2": "Donnez la corde à O'Connor et profitez de son absence.",
+      "3": "Résine du palmier dans l'étui, plus le talc : une craie.",
+      "4": "Portez la craie au moine et persuadez-le de réparer le bison."
+    }
+  },
+  "bison": {
+    "titre": "Remettre le bison en marche",
+    "indice": "Joshua a besoin d'outils puis de graisse, et le bison de courant.",
+    "piste": "La graisse est dans la benne de l'hôtel ; le courant, dans la cave.",
+    "reponse": {
+      "1": "Donnez la boîte à outils puis le beurre à Joshua.",
+      "2": "Graissez le câble avec le reste et fixez-le à la porte de la cave.",
+      "3": "Renvoyez O'Connor dans le palmier et empruntez le camion.",
+      "4": "Dans la cave, rétablissez le courant et prenez le détecteur de métaux."
+    }
+  },
+  "photo": {
+    "titre": "Faire la photo",
+    "indice": "La cabine photo est alimentée. Vous avez de quoi payer.",
+    "piste": "Glissez le jeton.",
+    "reponse": {
+      "1": "Mettez le jeton dans la cabine photo."
+    }
+  },
+  "maquillage": {
+    "titre": "Changer de tête",
+    "indice": "Lokelani sait faire des miracles avec un ordinateur.",
+    "piste": "Il lui faut des photos. Puis occupez-vous d'un oiseau.",
+    "reponse": {
+      "1": "Donnez les deux photos à Lokelani.",
+      "2": "Allez voir O'Connor et récupérez le cacatoès."
+    }
+  },
+  "prothese": {
+    "titre": "Aider Knife et Kaï",
+    "indice": "Quelque chose de précieux est enterré sur la plage.",
+    "piste": "Le détecteur et la tortue de sable.",
+    "reponse": {
+      "1": "Passez le détecteur sur la tortue de sable.",
+      "2": "Dites à Knife où surfer, pour disposer du hors-bord."
+    }
+  },
+  "coordonnees": {
+    "titre": "Retrouver la hutte du grand-père",
+    "indice": "Quelqu'un au camp militaire peut la localiser.",
+    "piste": "Le carnet de Leslie, puis sortez et revenez.",
+    "reponse": {
+      "1": "Parlez à Koala et à Kaï.",
+      "2": "Au camp, écrivez dans le carnet de localiser la hutte, sortez, revenez."
+    }
+  },
+  "gps": {
+    "titre": "Se procurer un GPS",
+    "indice": "Celui de O'Connor a changé de mains.",
+    "piste": "La console du gamin : votre lémurien peut l'occuper.",
+    "reponse": {
+      "1": "Demandez à O'Connor, puis regardez la console de Koala.",
+      "2": "Utilisez le lémurien sur Koala et prenez le GPS."
+    }
+  },
+  "hutte": {
+    "titre": "Gagner la hutte",
+    "indice": "L'appareil a besoin de la destination.",
+    "piste": "Combinez-le avec les coordonnées.",
+    "reponse": {
+      "1": "Entrez les coordonnées dans le GPS.",
+      "2": "Prenez la carapace de tortue et regardez les tombes."
+    }
+  },
+  "fin": {
+    "titre": "Trouver le grimoire",
+    "indice": "Il a une couverture métallique.",
+    "piste": "Détecteur sur les tombes, carapace pour creuser.",
+    "reponse": {
+      "1": "Rendez la prothèse à Kaï et interrogez-le.",
+      "2": "Détecteur sur les tombes, puis creusez avec la carapace."
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "jeu": "runaway1",
+  "chapitre": 3,
+  "etapes": [
+    {
+      "id": "cabane",
+      "apres": [],
+      "fait": {
+        "un": [
+          "c3_objet6",
+          "c3_objet9",
+          "c3_objet10",
+          "c3_objet14",
+          "c3_objet15",
+          "c3_objet16",
+          "c3_objet20",
+          "c3_objet22"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "camp",
+      "apres": [
+        "cabane"
+      ],
+      "fait": {
+        "tous": [
+          "c3_objet9",
+          "c3_objet16"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "c3_objet15"
+        },
+        {
+          "id": "2",
+          "fait": "c3_objet20"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4",
+          "fait": "c3_objet9"
+        },
+        {
+          "id": "5",
+          "fait": "c3_objet16"
+        }
+      ]
+    },
+    {
+      "id": "poudre",
+      "apres": [
+        "camp"
+      ],
+      "fait": {
+        "un": [
+          "c3_objet29",
+          "c3_objet30",
+          "c3_objet12"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        },
+        {
+          "id": "5"
+        }
+      ]
+    },
+    {
+      "id": "huile",
+      "apres": [
+        "poudre"
+      ],
+      "fait": "c3_objet12",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "mitrailleuse",
+      "apres": [
+        "huile"
+      ],
+      "fait": {
+        "tous": [
+          "c3_objet12",
+          {
+            "non": "c3_objet14"
+          },
+          {
+            "non": "c3_objet29"
+          },
+          {
+            "non": "c3_objet30"
+          }
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "hangar",
+      "apres": [
+        "camp"
+      ],
+      "fait": {
+        "un": [
+          "c3_objet19",
+          "c3_objet21",
+          "c3_objet26",
+          "c3_objet4",
+          "c3_objet5"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "explosifs",
+      "apres": [
+        "hangar",
+        "mitrailleuse"
+      ],
+      "fait": "c3_objet5",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4",
+          "fait": {
+            "un": [
+              "c3_objet4",
+              "c3_objet5"
+            ]
+          }
+        },
+        {
+          "id": "5"
+        },
+        {
+          "id": "6"
+        },
+        {
+          "id": "7"
+        },
+        {
+          "id": "8"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "explosifs"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+# address type   -- globals whose declared type in build/globals.h contradicts the original code (found with tools/experiments/audit_signs.py:
+# the code sign-extends / tests them as signed); applied to build/globals.h by gen_native.py
+5d5012 short
+5d58d0 short
+5e183c short
+5e1e40 short
+5c7ebc char
+5ffc88 char
+7fe616 short
+8be20a short
+8fe931 short
+a2b194 short
+a67b1a short
+# animation counter compared unsigned (jb/jae) up to 0x98: signed, it never gets there (the drill in the restoration lab looped forever)
+5d4260 byte
+5e225a ushort   # position in the save list: 16-bit in the original code
+# constants the original reads on one or two bytes, declared on four (the safe combination 85-29-54 of chapter 4 never matched)
+5a628e byte
+5a636f byte
+5a66cd byte
+5a66ce byte
+5a66cf byte
+5a66d0 byte
+5a66d1 byte
+5a66de byte
+5a66e8 byte
+5a66f2 byte
+5a674e byte
+5a676b byte
+5a678a byte
+5a67b1 byte
+5a67c6 byte
+5a67e6 byte
+5a67ee byte
+5a6802 byte
+5ae958 byte
+5ae959 byte
+5ae95a byte
+5ae95b byte
+5ae95c byte
+5b413c byte
+5b413d byte
+5b413e byte
+5b423c ushort
+5b423e ushort
+5b429c ushort
+5b429e ushort
+5b42dc ushort
+5b42de ushort
+5b8d9a ushort
+# runtime variables declared on four bytes but only accessed with one or two (reads took the neighbours in, writes cleared them)
+5a6410 ushort
+5d2400 ushort
+892788 ushort
+5e9380 short
+5e9382 short
+8fe927 short
+8fe929 short
+5d4380 byte
+5d46a0 byte
+691214 byte
+6bcc62 byte
+6db45c byte
+6f6321 byte
+6f6322 byte
+74fd16 byte
+7a7199 byte
+7fec24 byte
+83cca8 byte
+8927c0 byte
+92e49d byte
+92e4a4 byte
+9dce81 byte
+a67a51 byte
+a6a4da byte
+ac59c0 byte
+# the load menu's picture buffer: byte offsets are added to it (as a pointer on 4 bytes, scrolling the save list crashed)
+5e1e4c int

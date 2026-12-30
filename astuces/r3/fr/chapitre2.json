@@ -1,0 +1,43 @@
+{
+  "chambre": {
+    "titre": "Faire connaissance avec les lieux",
+    "indice": "Votre voisin de chambre a une imagination utile.",
+    "piste": "Fouillez votre lit, puis parlez de la bouche d'aération.",
+    "reponse": {
+      "1": "Parlez à Gabbo et à Ernie.",
+      "2": "Sous l'oreiller : couteau et bonbons.",
+      "3": "Essayez l'aération puis demandez à Marcelo ; obtenez la boîte imaginaire."
+    }
+  },
+  "recreation": {
+    "titre": "Fabriquer des bretelles",
+    "indice": "La salle de récréation regorge de fournitures et de passagers.",
+    "piste": "Un conducteur veut aller quelque part : faites-lui de la compagnie.",
+    "reponse": {
+      "1": "Prenez marqueur, clips, ardoise et bougies.",
+      "2": "Donnez un bonbon à Hollister.",
+      "3": "Écrivez « Rancho Cucamonga » sur une ardoise et échangez-la avec celle de M. Gentil.",
+      "4": "Coupez les sangles de sa valise et assemblez-les aux clips."
+    }
+  },
+  "casino": {
+    "titre": "Entrer au casino",
+    "indice": "Marcelo passe partout, bien équipé.",
+    "piste": "Donnez-lui sa boîte avec les bretelles.",
+    "reponse": {
+      "1": "Confiez la boîte imaginaire à Marcelo.",
+      "2": "Prenez le poids de la balance et le tube en plastique.",
+      "3": "Essayez la conduite d'aération, puis prévenez Gabbo."
+    }
+  },
+  "fin": {
+    "titre": "Trouver la carte des conduits",
+    "indice": "Il faut faire venir le réparateur.",
+    "piste": "Un radiateur, un voisin qui crie, un tableau de photos.",
+    "reponse": {
+      "1": "Tapez sur le radiateur pendant que Quickle râle.",
+      "2": "Gribouillez la photo d'Ernie au marqueur.",
+      "3": "Profitez-en pour fouiller la boîte à outils."
+    }
+  }
+}

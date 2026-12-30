@@ -1,0 +1,13 @@
+{
+  "id": "runaway1",
+  "name": "Runaway: A Road Adventure",
+  "gog_id": "1207658727",
+  "available": true,
+  "files": {
+    "Runaway.exe": {"size": 1884160, "sha256": "428ae002f5f24439dc6738f7d0a2adad367b323e715601f55624ae23b14901f2"},
+    "binkw32.dll": {"size": 377856, "sha256": "e3d19e66b6135925116c8e7585b6e6e3746e50d79f1ec863cda615b0189df1a9"}
+  },
+  "folders": ["Dataa", "Datav", "Resource"],
+  "exe": "Runaway.exe",
+  "outputs": ["runaway_native.exe", "native_game.dll"]
+}

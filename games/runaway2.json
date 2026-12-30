@@ -1,0 +1,41 @@
+{
+  "id": "runaway2",
+  "name": "Runaway 2: The Dream of the Turtle",
+  "gog_id": "1207659057",
+  "available": true,
+  "method": "lift",
+  "files": {
+    "Runaway2.exe": {
+      "size": 2519040,
+      "sha256": "92ecdfa38d414148fb3ac3371811f733d3d6047f4cee53ce2bdb2e0be087cc6b"
+    },
+    "binkw32.dll": {
+      "size": 193024,
+      "sha256": "de7820f6b557c60f250146e863579c9d1a0673dc92e2110829031a5783f4245c"
+    },
+    "mss32.dll": {
+      "size": 386048,
+      "sha256": "f41dc02f54252bbdac10878d08e350d09557f28ccea4dc8eea94a59744f71f52"
+    }
+  },
+  "fixes": [
+    {
+      "label": "couloir du chapitre 6 (RESOURCE.E03 défectueux de la version française, le jeu plante)",
+      "file": "Resource/RESOURCE.E03",
+      "bad_sha256": "74df17992868bed73a03c6dc25a462646f6db084b30a40c8ad30943f841ba54d",
+      "good_sha256": "b889069345c7ace8b963925b7a4cb3ac51997073ebcd8565cc839a54c81b088a",
+      "archive": "fixes/runaway2/RUN2_Correctif_Chap6_Metaboli.zip",
+      "member": "RESOURCE.E03"
+    }
+  ],
+  "folders": [
+    "Dataa",
+    "Datav",
+    "Resource"
+  ],
+  "exe": "Runaway2.exe",
+  "outputs": [
+    "runaway2_native.exe",
+    "native_game.dll"
+  ]
+}

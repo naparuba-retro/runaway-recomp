@@ -1,0 +1,47 @@
+{
+  "fers": {
+    "titre": "Se libérer",
+    "indice": "Regardez vos pieds, puis le pilier.",
+    "piste": "Un clou crochète les fers.",
+    "reponse": {
+      "1": "Parlez à Camille, prenez le coupe-papier et le presse-papier.",
+      "2": "Sortez le clou du pilier et donnez le coupe-papier à Camille.",
+      "3": "Utilisez le clou sur les fers.",
+      "4": "Prenez la bouteille et la langue de dragon."
+    }
+  },
+  "tresor": {
+    "titre": "Entrer dans la salle au trésor",
+    "indice": "Une épée garde la porte à fentes.",
+    "piste": "Il faut une longue planche pour la neutraliser.",
+    "reponse": {
+      "1": "Détachez le madrier de la fenêtre avec le coupe-papier.",
+      "2": "Langue de dragon puis presse-papier sur la porte du couloir.",
+      "3": "Utilisez le madrier sur la porte aux fentes.",
+      "4": "Prenez une idole en or."
+    }
+  },
+  "pirate": {
+    "titre": "Passer les épreuves du geôlier",
+    "indice": "Cruauté, pillage, et un peu d'histoire.",
+    "piste": "Un bain forcé compte comme une cruauté.",
+    "reponse": {
+      "1": "Parlez au geôlier.",
+      "2": "Donnez-lui l'idole, prenez le savon dans la caisse.",
+      "3": "Savon dans le tonneau, puis le chien dans l'eau ; montrez-le.",
+      "4": "Réponses : Long John Silver, médecin, le ski sur une tortue ; puis Henry et Diego passent d'abord.",
+      "5": "Donnez le certificat et faites remplir la bouteille.",
+      "6": "Prenez l'entonnoir dans la salle au trésor."
+    }
+  },
+  "fin": {
+    "titre": "Délier la langue du cacatoès",
+    "indice": "Il parle à proportion de ce qu'il mange.",
+    "piste": "Cinq graines, puis le globe.",
+    "reponse": {
+      "1": "Réparez le rebord et faites le transvasement des bouteilles.",
+      "2": "Donnez cinq graines au cacatoès.",
+      "3": "Tournez le globe : Japon (est), Terre-Neuve (ouest), Grèce."
+    }
+  }
+}

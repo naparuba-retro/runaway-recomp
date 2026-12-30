@@ -1,0 +1,4 @@
+# Fast start chapter 1 (~26 s): ESC -> menu, CHARGER, slot 2 (SAVEGAME/SAVEGAME.002 = hospital room, hero controllable). Copy to build/script.txt. Backup of saves in build/save_backup.
+8 key 27
+12 click 189 347
+16 click 688 165

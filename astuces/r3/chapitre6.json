@@ -1,0 +1,288 @@
+{
+  "jeu": "runaway3",
+  "chapitre": 6,
+  "etapes": [
+    {
+      "id": "tom",
+      "apres": [],
+      "fait": "a_crochet",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "crochet",
+      "apres": [],
+      "fait": "a_crochet",
+      "reponse": [
+        {
+          "id": "1"
+        }
+      ]
+    },
+    {
+      "id": "mallette",
+      "apres": [
+        "tom",
+        "crochet"
+      ],
+      "fait": "a_chalumeau",
+      "reponse": [
+        {
+          "id": "1",
+          "fait": {
+            "tous": [
+              "a_marteau",
+              "a_gravats"
+            ]
+          }
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3",
+          "fait": "a_mallette"
+        },
+        {
+          "id": "4",
+          "fait": "a_chalumeau"
+        }
+      ]
+    },
+    {
+      "id": "immeuble",
+      "apres": [
+        "mallette"
+      ],
+      "fait": {
+        "un": [
+          "a_epingle",
+          "a_jus",
+          "a_telephone",
+          "a_costume"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "telephone",
+      "apres": [
+        "immeuble"
+      ],
+      "fait": {
+        "un": [
+          "a_costume",
+          "a_prospectus",
+          "a_plan"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1",
+          "fait": {
+            "un": [
+              "a_telephone",
+              {
+                "tous": [
+                  "a_jus",
+                  "a_ficelle"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "2",
+          "fait": "a_telephone"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "sortir",
+      "apres": [
+        "telephone"
+      ],
+      "fait": "laverie_ouverte",
+      "reponse": [
+        {
+          "id": "1",
+          "fait": {
+            "tous": [
+              "a_costume",
+              "a_prospectus"
+            ]
+          }
+        },
+        {
+          "id": "2",
+          "fait": "a_banderole"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "equipement",
+      "apres": [
+        "sortir"
+      ],
+      "fait": {
+        "tous": [
+          "a_peinture",
+          "a_masque"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "a_peinture"
+        },
+        {
+          "id": "2",
+          "fait": "a_masque"
+        }
+      ]
+    },
+    {
+      "id": "acteur",
+      "apres": [
+        "sortir"
+      ],
+      "fait": {
+        "tous": [
+          "laverie_ouverte",
+          "serveur_daccord"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        }
+      ]
+    },
+    {
+      "id": "poule",
+      "apres": [
+        "acteur"
+      ],
+      "fait": {
+        "un": [
+          "a_poule",
+          "a_script"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4",
+          "fait": "a_poule"
+        }
+      ]
+    },
+    {
+      "id": "script",
+      "apres": [
+        "poule"
+      ],
+      "fait": "a_script",
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "a_script"
+        }
+      ]
+    },
+    {
+      "id": "argent",
+      "apres": [
+        "poule"
+      ],
+      "fait": "mallette_remplie",
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "a_billets"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "piege",
+      "apres": [
+        "argent",
+        "equipement"
+      ],
+      "fait": "mallette_piegee",
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "mallette_peinte"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "deguisement",
+      "apres": [
+        "script",
+        "piege"
+      ],
+      "fait": "costume_repasse",
+      "reponse": [
+        {
+          "id": "1"
+        }
+      ]
+    },
+    {
+      "id": "garde",
+      "apres": [
+        "deguisement"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

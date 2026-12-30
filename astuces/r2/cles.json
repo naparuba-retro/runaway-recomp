@@ -1,0 +1,337 @@
+{
+  "c1_objet11": {
+    "type": "objet",
+    "chapitre": 1,
+    "id": 11
+  },
+  "c1_objet14": {
+    "type": "objet",
+    "chapitre": 1,
+    "id": 14
+  },
+  "c1_objet15": {
+    "type": "objet",
+    "chapitre": 1,
+    "id": 15
+  },
+  "c1_objet18": {
+    "type": "objet",
+    "chapitre": 1,
+    "id": 18
+  },
+  "c1_objet3": {
+    "type": "objet",
+    "chapitre": 1,
+    "id": 3
+  },
+  "c1_objet4": {
+    "type": "objet",
+    "chapitre": 1,
+    "id": 4
+  },
+  "c1_objet6": {
+    "type": "objet",
+    "chapitre": 1,
+    "id": 6
+  },
+  "c1_objet7": {
+    "type": "objet",
+    "chapitre": 1,
+    "id": 7
+  },
+  "c1_objet9": {
+    "type": "objet",
+    "chapitre": 1,
+    "id": 9
+  },
+  "c2_objet10": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 10
+  },
+  "c2_objet11": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 11
+  },
+  "c2_objet12": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 12
+  },
+  "c2_objet13": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 13
+  },
+  "c2_objet14": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 14
+  },
+  "c2_objet15": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 15
+  },
+  "c2_objet16": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 16
+  },
+  "c2_objet17": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 17
+  },
+  "c2_objet18": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 18
+  },
+  "c2_objet2": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 2
+  },
+  "c2_objet20": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 20
+  },
+  "c2_objet21": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 21
+  },
+  "c2_objet3": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 3
+  },
+  "c2_objet4": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 4
+  },
+  "c2_objet5": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 5
+  },
+  "c2_objet6": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 6
+  },
+  "c2_objet7": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 7
+  },
+  "c3_objet1": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 1
+  },
+  "c3_objet10": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 10
+  },
+  "c3_objet11": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 11
+  },
+  "c3_objet12": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 12
+  },
+  "c3_objet13": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 13
+  },
+  "c3_objet14": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 14
+  },
+  "c3_objet15": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 15
+  },
+  "c3_objet17": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 17
+  },
+  "c3_objet2": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 2
+  },
+  "c3_objet6": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 6
+  },
+  "c4_objet10": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 10
+  },
+  "c4_objet11": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 11
+  },
+  "c4_objet17": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 17
+  },
+  "c4_objet19": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 19
+  },
+  "c4_objet20": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 20
+  },
+  "c4_objet3": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 3
+  },
+  "c4_objet4": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 4
+  },
+  "c4_objet5": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 5
+  },
+  "c4_objet6": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 6
+  },
+  "c4_objet7": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 7
+  },
+  "c4_objet8": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 8
+  },
+  "c4_objet9": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 9
+  },
+  "c5_objet1": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 1
+  },
+  "c5_objet10": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 10
+  },
+  "c5_objet12": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 12
+  },
+  "c5_objet13": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 13
+  },
+  "c5_objet14": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 14
+  },
+  "c5_objet15": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 15
+  },
+  "c5_objet16": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 16
+  },
+  "c5_objet4": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 4
+  },
+  "c5_objet5": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 5
+  },
+  "c5_objet7": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 7
+  },
+  "c5_objet8": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 8
+  },
+  "c5_objet9": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 9
+  },
+  "c6_objet1": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 1
+  },
+  "c6_objet10": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 10
+  },
+  "c6_objet11": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 11
+  },
+  "c6_objet12": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 12
+  },
+  "c6_objet7": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 7
+  },
+  "c6_objet8": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 8
+  },
+  "c6_objet9": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 9
+  }
+}

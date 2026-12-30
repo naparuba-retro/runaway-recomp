@@ -1,0 +1,184 @@
+{
+  "jeu": "runaway2",
+  "chapitre": 4,
+  "etapes": [
+    {
+      "id": "refuge",
+      "apres": [],
+      "fait": "c4_objet7",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "ben",
+      "apres": [
+        "refuge"
+      ],
+      "fait": {
+        "un": [
+          "c4_objet10",
+          "c4_objet6",
+          "c4_objet5"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "cabane",
+      "apres": [
+        "ben"
+      ],
+      "fait": {
+        "un": [
+          "c4_objet6",
+          "c4_objet19"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "elan",
+      "apres": [
+        "cabane"
+      ],
+      "fait": {
+        "un": [
+          "c4_objet8",
+          "c4_objet9"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "sifflet",
+      "apres": [
+        "elan"
+      ],
+      "fait": "c4_objet17",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "flacons",
+      "apres": [
+        "sifflet"
+      ],
+      "fait": {
+        "un": [
+          {
+            "tous": [
+              "c4_objet20",
+              {
+                "non": "c4_objet8"
+              }
+            ]
+          },
+          "c4_objet4",
+          "c4_objet3"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "peche",
+      "apres": [
+        "flacons"
+      ],
+      "fait": {
+        "un": [
+          "c4_objet3",
+          {
+            "tous": [
+              "c4_objet17",
+              "c4_objet20",
+              {
+                "non": "c4_objet11"
+              }
+            ]
+          }
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "peche"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    }
+  ]
+}

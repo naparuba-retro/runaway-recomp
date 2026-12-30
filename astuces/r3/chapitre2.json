@@ -1,0 +1,100 @@
+{
+  "jeu": "runaway3",
+  "chapitre": 2,
+  "etapes": [
+    {
+      "id": "chambre",
+      "apres": [],
+      "fait": {
+        "un": [
+          "a_boite_imag",
+          "a_bretelles",
+          "a_cle",
+          "a_poids"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2",
+          "fait": "a_bonbons"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "recreation",
+      "apres": [
+        "chambre"
+      ],
+      "fait": {
+        "un": [
+          "a_bretelles",
+          "a_cle",
+          "a_poids"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3",
+          "fait": "a_marqueur"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "casino",
+      "apres": [
+        "recreation"
+      ],
+      "fait": {
+        "un": [
+          "a_poids",
+          "a_carte"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2",
+          "fait": "a_poids"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "casino"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    }
+  ]
+}

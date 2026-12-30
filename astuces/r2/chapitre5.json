@@ -1,0 +1,187 @@
+{
+  "jeu": "runaway2",
+  "chapitre": 5,
+  "etapes": [
+    {
+      "id": "pont",
+      "apres": [],
+      "fait": "c5_objet9",
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "c5_objet12"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "tubes",
+      "apres": [
+        "pont"
+      ],
+      "fait": {
+        "un": [
+          "c5_objet7",
+          "c5_objet8"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "soute",
+      "apres": [
+        "tubes"
+      ],
+      "fait": "c5_objet5",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "bouteilles",
+      "apres": [
+        "soute"
+      ],
+      "fait": {
+        "un": [
+          "c5_objet10",
+          "c5_objet13"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "carnet",
+      "apres": [
+        "bouteilles"
+      ],
+      "fait": {
+        "un": [
+          "c5_objet14",
+          "c5_objet15",
+          "c5_objet1",
+          "c5_objet4",
+          "c5_objet16"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "casque",
+      "apres": [
+        "carnet"
+      ],
+      "fait": {
+        "un": [
+          "c5_objet1",
+          "c5_objet4",
+          "c5_objet16",
+          {
+            "tous": [
+              "c5_objet8",
+              "c5_objet14",
+              {
+                "non": "c5_objet15"
+              }
+            ]
+          }
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "plongee",
+      "apres": [
+        "casque"
+      ],
+      "fait": {
+        "un": [
+          "c5_objet4",
+          "c5_objet16"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "aimants",
+      "apres": [
+        "plongee"
+      ],
+      "fait": "c5_objet16",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "aimants"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

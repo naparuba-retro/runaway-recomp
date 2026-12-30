@@ -1,0 +1,98 @@
+{
+  "douglasville": {
+    "titre": "Explorer Douglasville",
+    "indice": "La banque et le bureau du shérif gardent des bricoles utiles.",
+    "piste": "Fouillez chaque bâtiment, y compris par terre.",
+    "reponse": {
+      "1": "Prenez les bûches chez le shérif.",
+      "2": "À la banque, prenez le tampon et l'agrafeuse.",
+      "3": "Au saloon, prenez le pot de fleurs et le sécateur.",
+      "4": "Actionnez la catapulte de l'atelier, prenez le bloc à poncer au balcon.",
+      "5": "Devant la mine, ramassez la burette."
+    }
+  },
+  "joshua_cle": {
+    "titre": "Aider Joshua",
+    "indice": "La roue de la moto doit entraîner la machine. Ensuite, il lui faut une clé de 10.",
+    "piste": "La sangle du chariot, une fois agrafée, fera une courroie. La clé, c'est l'artiste qui l'a.",
+    "reponse": {
+      "1": "Regardez le chariot près de l'hôtel puis coupez sa sangle.",
+      "2": "Essayez la sangle sur la moto, puis agrafez-la.",
+      "3": "Donnez la courroie à Joshua.",
+      "4": "Demandez la clé à Saturne.",
+      "5": "Remplissez la burette à sa fontaine, avec sa permission.",
+      "6": "Jetez le pot de fleurs du balcon, puis ramassez la clé en bas.",
+      "7": "Portez-la à Joshua."
+    }
+  },
+  "oeuvre": {
+    "titre": "Créer une œuvre d'art",
+    "indice": "Saturne ne cède son carburant que contre une œuvre.",
+    "piste": "Une pierre polie, puis illuminée.",
+    "reponse": {
+      "1": "Prenez la pierre près du puits de Mama Dorita.",
+      "2": "Poncez-la.",
+      "3": "Ajoutez-lui le morceau d'ambre et montrez-la."
+    }
+  },
+  "essence": {
+    "titre": "Doser le carburant",
+    "indice": "Il faut 40 cm3 de concentré dans un litre d'eau, avec deux tubes de 50 et 30.",
+    "piste": "Videz le 50 dans le 30 pour obtenir des différences.",
+    "reponse": {
+      "1": "Remplissez le 50, versez dans le 30 (reste 20).",
+      "2": "Videz le 30, versez-y les 20.",
+      "3": "Remplissez le 50, complétez le 30 : il reste 40 dans le 50.",
+      "4": "Ajoutez-les à la bouteille d'eau."
+    }
+  },
+  "joshua": {
+    "titre": "Faire partir Joshua",
+    "indice": "La machine attend son carburant et un air de musique.",
+    "piste": "Cinq notes, dans le bon ordre.",
+    "reponse": {
+      "1": "Mettez l'essence dans la moto.",
+      "2": "Jouez Do, Sol, Mi, Si, La.",
+      "3": "Prenez le casque au fond du cratère.",
+      "4": "Dans la tente, prenez la torche et la corde."
+    }
+  },
+  "cellule": {
+    "titre": "Libérer le docteur",
+    "indice": "Le sous-sol de la banque d'abord, puis la vieille locomotive.",
+    "piste": "Une statue lourde et une catapulte ouvrent le plancher ; la clé est coincée dans la cheminée de la locomotive.",
+    "reponse": {
+      "1": "Racontez à Sushi ce que vous avez vu à la banque.",
+      "2": "Offrez le casque à Saturne.",
+      "3": "Au chalumeau et à la grue, posez la statue sur la catapulte.",
+      "4": "Actionnez le levier.",
+      "5": "Mettez les bûches dans la chaudière.",
+      "6": "Versez cinq burettes d'eau dans le réservoir.",
+      "7": "Allumez au chalumeau, tournez la valve, tirez le levier.",
+      "8": "Ramassez la clé de la cellule."
+    }
+  },
+  "coffre": {
+    "titre": "Trouver la carte de la mine",
+    "indice": "Le docteur enfermé avait l'oreille fine.",
+    "piste": "Son stéthoscope fait parler le coffre.",
+    "reponse": {
+      "1": "Ouvrez la cellule et prenez le liniment.",
+      "2": "Au sous-sol de la banque, essayez le coffre.",
+      "3": "Retournez chercher le stéthoscope.",
+      "4": "85 à droite, 29 à gauche, 54 à droite."
+    }
+  },
+  "mine": {
+    "titre": "Entrer dans la mine",
+    "indice": "Oscar a la force, et un péché mignon.",
+    "piste": "Fabriquez-lui du tabac à chiquer, puis redemandez.",
+    "reponse": {
+      "1": "Demandez son aide à Oscar.",
+      "2": "Tampon et jatte font un mortier.",
+      "3": "Écrasez les feuilles et mélangez le liniment.",
+      "4": "Donnez le tabac à Oscar, demandez son aide.",
+      "5": "Entrez dans la mine."
+    }
+  }
+}

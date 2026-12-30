@@ -1,0 +1,86 @@
+{
+  "pont": {
+    "titre": "Faire le point à bord",
+    "indice": "Sushi, Robby et Saturne : parlez à tout le monde.",
+    "piste": "La suite Neptune et le pont ont des objets à prendre.",
+    "reponse": {
+      "1": "Prenez le trident dans la suite Neptune.",
+      "2": "Parlez à Sushi, puis à Robby et Saturne.",
+      "3": "Sur le pont, prenez le balai et un sac de sable."
+    }
+  },
+  "tubes": {
+    "titre": "Rencontrer Dean et visiter la réserve",
+    "indice": "Le digicode ouvre la voie.",
+    "piste": "La réserve de plongée a des pièces de rechange.",
+    "reponse": {
+      "1": "Entrez le code dans le couloir, parlez à Camille puis à Dean.",
+      "2": "Prenez deux tubes dans les caisses de la salle de plongée."
+    }
+  },
+  "soute": {
+    "titre": "Entrer dans la seconde soute",
+    "indice": "La porte retombe.",
+    "piste": "Calez-la.",
+    "reponse": {
+      "1": "Essayez le bouton rouge deux fois.",
+      "2": "Bloquez la porte avec le balai."
+    }
+  },
+  "bouteilles": {
+    "titre": "Vider la cuve et trouver des bouteilles",
+    "indice": "Les messages de paix ouvrent des portes, et Camille a soif de compagnie.",
+    "piste": "Parlez vins avec Camille, puis vidangez la cuve.",
+    "reponse": {
+      "1": "Demandez à Sushi la clé des vitrines.",
+      "2": "Portez des messages apaisants à Robby et Saturne.",
+      "3": "Parlez à Camille du vin et du magazine.",
+      "4": "Vidangez la cuve ; en remontant, prenez les bouteilles et videz-les en cabine."
+    }
+  },
+  "carnet": {
+    "titre": "Donner une idée à Saturne",
+    "indice": "Il veut ralentir l'ingestion des aliments. Passez d'abord par la salle de plongée.",
+    "piste": "Une fourchette qui fait sablier.",
+    "reponse": {
+      "1": "Remplissez les bouteilles de sable, liez-les aux colliers, ajoutez le trident.",
+      "2": "Donnez le sablier-fourchette à Saturne contre un carnet neuf."
+    }
+  },
+  "casque": {
+    "titre": "Obtenir le casque de Robby",
+    "indice": "Dean d'abord, puis redevenez messager.",
+    "piste": "Embellissez les messages : un gros pétard fera l'affaire.",
+    "reponse": {
+      "1": "Donnez le carnet à Dean et récupérez le magazine.",
+      "2": "Faites la navette entre Robby et Saturne."
+    }
+  },
+  "plongee": {
+    "titre": "Plonger et sortir du piège",
+    "indice": "Le tuyau doit être complet. Quand le digicode lâche, il reste l'interphone.",
+    "piste": "Assemblez les tuyaux, puis passez par l'écoutille.",
+    "reponse": {
+      "1": "Portez le casque à Saturne et plongez.",
+      "2": "Prenez la scie et faites une brosse du balai.",
+      "3": "Par l'interphone, faites ouvrir l'écoutille."
+    }
+  },
+  "aimants": {
+    "titre": "Forcer le passage",
+    "indice": "La cabine du galion résiste, et le pied-de-biche est enfermé.",
+    "piste": "Saturne a de quoi attirer le métal.",
+    "reponse": {
+      "1": "Parlez à Sushi, allez sur le pont, puis voyez la cale.",
+      "2": "Prenez les électro-aimants chez Saturne."
+    }
+  },
+  "fin": {
+    "titre": "Récupérer le pied-de-biche",
+    "indice": "Les aimants, à travers la porte.",
+    "piste": "Sur l'écoutille.",
+    "reponse": {
+      "1": "Utilisez les électro-aimants sur la porte de l'écoutille."
+    }
+  }
+}

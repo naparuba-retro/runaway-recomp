@@ -1,0 +1,33 @@
+# Chapter 5 (data/solutions/chapitre5.txt), from the save at its start (35) to chapter 6.
+load 35; sleep 10; idle
+# cliff: plank, pick head under it, femur, pickaxe, big nail
+get 8 10; get 9 15; get 2 14; mix 15 14
+use 15 6; sleep 20; idle; need 16
+# the rope must be tried on the rock first, then the nail, then the rope on the nail
+use 6 4; sleep 20; idle; drop
+use 16 5; sleep 20; idle; gone 16
+click 1000 420; sleep 15; idle; click 1000 420; sleep 12; idle
+take 6; move 820 380; sleep 2; click 820 380; sleep 25; idle; mark village
+# crypt: crucifix blocked, branch, clean the mouth, crucifix again
+go 19
+use 4 2; sleep 20; idle; drop
+get 5 8
+use 8 2; sleep 25; idle; drop
+use 4 2; sleep 30; idle; drop
+act 4 4; sleep 40; idle; need 9; mark crypte
+# back through the canyon view (click the village), then the cave on the right
+go 3
+click 92 232; sleep 25; idle
+go 3
+act 1 1; sleep 25; idle
+get 2 11; mark tomahawk
+go 6
+# roofs: house door, then the doors leading to the rope
+act 8 4; sleep 20; idle
+click 224 292; sleep 25; idle
+click 272 180; sleep 25; idle
+click 424 144; sleep 25; idle
+take 11; move 519 376; sleep 2; click 519 376; sleep 25; idle; need 12; mark corde
+# splint
+mix 11 10; need 13
+use 13 1; sleep 30; idle; mark fin

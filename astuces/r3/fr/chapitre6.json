@@ -1,0 +1,132 @@
+{
+  "tom": {
+    "titre": "Se faire un allié",
+    "indice": "L'homme en haut de l'échelle manque d'idées. Vous, vous avez vécu une histoire qui en vaut la peine.",
+    "piste": "Proposez à Tom de raconter vos anciennes aventures.",
+    "reponse": {
+      "1": "Grimpez à l'échelle et parlez à Tom de scénarios.",
+      "2": "Choisissez l'histoire du gros loser qui renverse une jolie fille.",
+      "3": "Complétez avec les drag queens du désert, puis le village fantôme du Far West."
+    }
+  },
+  "crochet": {
+    "titre": "Trouver de quoi forcer les choses",
+    "indice": "Explorez la ruelle jusqu'au bout.",
+    "piste": "Quelque chose traîne près du store métallique.",
+    "reponse": {
+      "1": "Allez au fond de la ruelle, puis encore au fond. Ramassez le crochet en bas à gauche du store."
+    }
+  },
+  "mallette": {
+    "titre": "Visiter le chantier",
+    "indice": "La grue peut encore servir.",
+    "piste": "Ouvrez la cabine de la grue : ce qu'elle soulève cache quelque chose.",
+    "reponse": {
+      "1": "Entrez dans le bâtiment délabré et prenez le marteau et un gravat.",
+      "2": "Forcez la porte de la grue avec le crochet.",
+      "3": "Descendez dans le trou et prenez la mallette.",
+      "4": "Ouvrez la mallette depuis l'inventaire."
+    }
+  },
+  "immeuble": {
+    "titre": "Entrer chez Bennett",
+    "indice": "Puisque la porte est gardée, pensez aux hauteurs.",
+    "piste": "Une grande poule en métal, sur le toit, ferait un beau toboggan.",
+    "reponse": {
+      "1": "Prenez l'ascenseur à côté du bureau de Tom.",
+      "2": "Sur le toit, regardez la poule d'or géante.",
+      "3": "Utilisez le chalumeau sur sa patte."
+    }
+  },
+  "telephone": {
+    "titre": "Gina : donner des nouvelles à Brian",
+    "indice": "Un vieux jeu d'enfant permet de se parler de loin.",
+    "piste": "Deux bouteilles et un fil. Puis un passage qui descend.",
+    "reponse": {
+      "1": "Prenez deux fois du jus dans l'étagère, et la ficelle.",
+      "2": "Percez les bouteilles avec l'épingle à cravate, puis attachez-les avec la ficelle.",
+      "3": "Lancez le tout dans la trappe à linge."
+    }
+  },
+  "sortir": {
+    "titre": "Ressortir en gardant un accès",
+    "indice": "Avant de partir, assurez-vous de pouvoir revenir.",
+    "piste": "Quelque chose pend dehors, à la fenêtre au-dessus du plan de travail.",
+    "reponse": {
+      "1": "Prenez le costume et les prospectus à la laverie.",
+      "2": "Grimpez à la fenêtre et prenez la banderole de Gina.",
+      "3": "Montez avec le monte-charge et attachez la banderole à la porte."
+    }
+  },
+  "equipement": {
+    "titre": "Fouiller le quartier",
+    "indice": "Il reste des choses utiles dehors, et pas dans les endroits les plus propres.",
+    "piste": "Regardez les poubelles et le sol de la ruelle.",
+    "reponse": {
+      "1": "Prenez la bombe de peinture dans la poubelle.",
+      "2": "Ouvrez la bouche d'égout avec le crochet et prenez le masque."
+    }
+  },
+  "acteur": {
+    "titre": "Plan : trouver un faux mafieux",
+    "indice": "Quelqu'un tout près rêve de jouer un grand rôle.",
+    "piste": "Parlez au serveur, et insistez.",
+    "reponse": {
+      "1": "Sonnez à la porte du restaurant et parlez au serveur, plusieurs fois, jusqu'à lui proposer le rôle d'un parrain."
+    }
+  },
+  "poule": {
+    "titre": "Plan : contenter un scénariste",
+    "indice": "Tom regrette un objet. Un client du restaurant n'y est pas pour rien.",
+    "piste": "Échangez la statuette contre quelque chose de même forme et de même poids.",
+    "reponse": {
+      "1": "Demandez à Tom : la poule d'or, son film, puis qui a volé son script.",
+      "2": "Entrez au restaurant par la petite fenêtre de la ruelle.",
+      "3": "Le gravat est trop lourd : frappez-le avec le marteau.",
+      "4": "Faites l'échange."
+    }
+  },
+  "script": {
+    "titre": "Plan : préparer l'acteur",
+    "indice": "Une bonne action mérite un texte.",
+    "piste": "Rendez la statuette à son propriétaire.",
+    "reponse": {
+      "1": "Donnez la poule d'or à Tom."
+    }
+  },
+  "argent": {
+    "titre": "Plan : réunir une fortune",
+    "indice": "De loin, une liasse ressemble à une liasse.",
+    "piste": "Quelques vrais billets sur beaucoup de papier.",
+    "reponse": {
+      "1": "Au restaurant, prenez les billets de l'ivrogne.",
+      "2": "Réunissez les billets et les prospectus.",
+      "3": "Rangez la liasse dans la mallette."
+    }
+  },
+  "piege": {
+    "titre": "Plan : tendre le piège",
+    "indice": "La mallette doit avoir l'air neuve, et réserver une surprise.",
+    "piste": "Chez Tom, un bocal sent très fort.",
+    "reponse": {
+      "1": "Peignez la mallette.",
+      "2": "Utilisez la mallette sur les bocaux, près du bureau de Tom."
+    }
+  },
+  "deguisement": {
+    "titre": "Plan : habiller l'acteur",
+    "indice": "Un parrain ne porte pas un costume froissé.",
+    "piste": "Gina a ce qu'il faut là-haut.",
+    "reponse": {
+      "1": "À la laverie, parlez à Gina par la bouteille et abordez le fer à repasser."
+    }
+  },
+  "garde": {
+    "titre": "Passer le garde du corps",
+    "indice": "Il suffit de l'envoyer ailleurs.",
+    "piste": "Provoquez-le et attirez-le vers un endroit dangereux.",
+    "reponse": {
+      "1": "Allez dans la rue principale, parlez au garde et choisissez « Chantier »."
+    }
+  }
+}

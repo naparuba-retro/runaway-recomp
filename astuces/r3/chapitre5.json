@@ -1,0 +1,67 @@
+{
+  "jeu": "runaway3",
+  "chapitre": 5,
+  "etapes": [
+    {
+      "id": "ruelle",
+      "apres": [],
+      "fait": {
+        "un": [
+          "a_grenade",
+          "a_epingle",
+          "a_seau"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "camp",
+      "apres": [
+        "ruelle"
+      ],
+      "fait": {
+        "un": [
+          "a_epingle",
+          "a_seau"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "camp"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "a_seau"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    }
+  ]
+}

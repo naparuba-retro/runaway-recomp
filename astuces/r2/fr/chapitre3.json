@@ -1,0 +1,84 @@
+{
+  "camera": {
+    "titre": "Aveugler la caméra",
+    "indice": "On vous surveille. De quoi couvrir l'objectif traîne dans la salle.",
+    "piste": "Une socket-cam et de quoi la fixer.",
+    "reponse": {
+      "1": "Prenez le sachet sur la table et le ruban sur le paillasson de la passerelle.",
+      "2": "Prenez la socket-cam dans les caisses et fixez-la sur la caméra.",
+      "3": "Parlez avec O'Connor."
+    }
+  },
+  "mallette": {
+    "titre": "Ouvrir la mallette",
+    "indice": "O'Connor vous a laissé de quoi faire.",
+    "piste": "Ce que contient l'enveloppe ouvre la mallette.",
+    "reponse": {
+      "1": "Regardez dans l'enveloppe.",
+      "2": "Utilisez l'anneau sur la mallette."
+    }
+  },
+  "ameba": {
+    "titre": "Faire parler l'Ameba",
+    "indice": "Il manque des billes, et quelqu'un les a.",
+    "piste": "Effacez sa mémoire : le neuroliseur sert à ça.",
+    "reponse": {
+      "1": "Insérez le badge dans la fente de l'Ameba.",
+      "2": "Utilisez le neuroliseur sur O'Connor.",
+      "3": "Mettez les billes dans les orifices, puis le gant catalyseur.",
+      "4": "Lisez les documents de Simon sur l'ordinateur et appliquez-les."
+    }
+  },
+  "joshua": {
+    "titre": "Consulter Joshua à distance",
+    "indice": "Pensez fort à la crique, plusieurs fois.",
+    "piste": "Regardez d'abord le panneau de l'élévateur : il donne un sujet de plus.",
+    "reponse": {
+      "1": "Parlez à Joshua de l'Ameba, puis retournez voir sa jokarectomie.",
+      "2": "La troisième fois, demandez-lui ses instruments."
+    }
+  },
+  "tiki": {
+    "titre": "Passer par la bouche du tiki",
+    "indice": "La plate-forme n'obéit pas sans un peu de dentisterie.",
+    "piste": "Les sondes sur le panneau.",
+    "reponse": {
+      "1": "Utilisez les instruments sur le panneau de commande.",
+      "2": "Passez la bouche, prenez le fouet et le bocal près du cadavre."
+    }
+  },
+  "tarentule": {
+    "titre": "Attraper l'évadée",
+    "indice": "Une araignée a disparu : elle n'est pas loin.",
+    "piste": "Il vous faut le sachet.",
+    "reponse": {
+      "1": "Entrez dans la galerie et écoutez.",
+      "2": "Capturez la tarentule avec le sachet plastique."
+    }
+  },
+  "gant": {
+    "titre": "Récupérer le gant",
+    "indice": "Lâchée n'importe comment, elle ira du mauvais côté.",
+    "piste": "Fermez-lui l'autre chemin avec un répulsif.",
+    "reponse": {
+      "1": "En bas, utilisez le bocal ouvert avec les instruments sur la porte du fond.",
+      "2": "Remontez et lâchez la tarentule."
+    }
+  },
+  "talkie": {
+    "titre": "Appeler à l'aide",
+    "indice": "Regardez l'autel.",
+    "piste": "Il y a un appareil à prendre.",
+    "reponse": {
+      "1": "Prenez le talkie-walkie sur l'autel."
+    }
+  },
+  "fin": {
+    "titre": "Sortir par la statue",
+    "indice": "Elle a une boucle d'oreille.",
+    "piste": "Le fouet.",
+    "reponse": {
+      "1": "Ressortez et utilisez le fouet sur la boucle d'oreille gauche."
+    }
+  }
+}

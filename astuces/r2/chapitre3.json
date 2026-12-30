@@ -1,0 +1,173 @@
+{
+  "jeu": "runaway2",
+  "chapitre": 3,
+  "etapes": [
+    {
+      "id": "camera",
+      "apres": [],
+      "fait": {
+        "un": [
+          "c3_objet6",
+          "c3_objet1",
+          "c3_objet2"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "mallette",
+      "apres": [
+        "camera"
+      ],
+      "fait": {
+        "un": [
+          "c3_objet1",
+          "c3_objet2"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "ameba",
+      "apres": [
+        "mallette"
+      ],
+      "fait": {
+        "un": [
+          "c3_objet10",
+          "c3_objet17"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "joshua",
+      "apres": [
+        "ameba"
+      ],
+      "fait": "c3_objet17",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "tiki",
+      "apres": [
+        "joshua"
+      ],
+      "fait": {
+        "un": [
+          "c3_objet12",
+          "c3_objet13"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "tarentule",
+      "apres": [
+        "tiki"
+      ],
+      "fait": {
+        "un": [
+          "c3_objet15",
+          "c3_objet14"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "gant",
+      "apres": [
+        "tarentule"
+      ],
+      "fait": {
+        "un": [
+          "c3_objet14",
+          "c3_objet11"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        }
+      ]
+    },
+    {
+      "id": "talkie",
+      "apres": [
+        "gant"
+      ],
+      "fait": "c3_objet11",
+      "reponse": [
+        {
+          "id": "1"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "talkie"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

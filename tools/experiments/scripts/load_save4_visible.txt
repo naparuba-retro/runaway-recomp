@@ -1,0 +1,4 @@
+# Same as load_save4 but waits for the logos to finish by themselves (the game creates its 1024x768 display then; with the early ESC the window stays 0x0 and invisible)
+24 key 27
+28 click 189 347
+32 click 477 310

@@ -1,0 +1,2 @@
+# regex<TAB>replacement: the touch layer's hooks in the generated C
+SetCursorPos\(\(int\)param_1,\(int\)param_2\)	rt_setcursor((int)param_1,(int)param_2)

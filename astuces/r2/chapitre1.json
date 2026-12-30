@@ -1,0 +1,122 @@
+{
+  "jeu": "runaway2",
+  "chapitre": 1,
+  "etapes": [
+    {
+      "id": "cabine",
+      "apres": [],
+      "fait": {
+        "un": [
+          "c1_objet11",
+          "c1_objet18"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1",
+          "fait": "c1_objet9"
+        },
+        {
+          "id": "2",
+          "fait": "c1_objet15"
+        },
+        {
+          "id": "3",
+          "fait": "c1_objet18"
+        }
+      ]
+    },
+    {
+      "id": "trappe",
+      "apres": [
+        "cabine"
+      ],
+      "fait": "c1_objet6",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "sacoche",
+      "apres": [
+        "trappe"
+      ],
+      "fait": {
+        "un": [
+          "c1_objet3",
+          "c1_objet4"
+        ]
+      },
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        },
+        {
+          "id": "4"
+        }
+      ]
+    },
+    {
+      "id": "placard",
+      "apres": [
+        "sacoche"
+      ],
+      "fait": "c1_objet7",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "lemurien",
+      "apres": [
+        "placard"
+      ],
+      "fait": "c1_objet14",
+      "reponse": [
+        {
+          "id": "1"
+        },
+        {
+          "id": "2"
+        },
+        {
+          "id": "3"
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "apres": [
+        "lemurien"
+      ],
+      "fait": null,
+      "reponse": [
+        {
+          "id": "1"
+        }
+      ]
+    }
+  ]
+}

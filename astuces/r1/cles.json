@@ -1,0 +1,267 @@
+{
+  "c2_objet11": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 11
+  },
+  "c2_objet12": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 12
+  },
+  "c2_objet13": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 13
+  },
+  "c2_objet14": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 14
+  },
+  "c2_objet15": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 15
+  },
+  "c2_objet16": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 16
+  },
+  "c2_objet17": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 17
+  },
+  "c2_objet24": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 24
+  },
+  "c2_objet25": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 25
+  },
+  "c2_objet5": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 5
+  },
+  "c2_objet7": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 7
+  },
+  "c2_objet8": {
+    "type": "objet",
+    "chapitre": 2,
+    "id": 8
+  },
+  "c3_objet10": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 10
+  },
+  "c3_objet12": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 12
+  },
+  "c3_objet14": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 14
+  },
+  "c3_objet15": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 15
+  },
+  "c3_objet16": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 16
+  },
+  "c3_objet19": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 19
+  },
+  "c3_objet20": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 20
+  },
+  "c3_objet21": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 21
+  },
+  "c3_objet22": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 22
+  },
+  "c3_objet26": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 26
+  },
+  "c3_objet29": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 29
+  },
+  "c3_objet30": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 30
+  },
+  "c3_objet4": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 4
+  },
+  "c3_objet5": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 5
+  },
+  "c3_objet6": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 6
+  },
+  "c3_objet9": {
+    "type": "objet",
+    "chapitre": 3,
+    "id": 9
+  },
+  "c4_objet10": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 10
+  },
+  "c4_objet12": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 12
+  },
+  "c4_objet13": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 13
+  },
+  "c4_objet17": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 17
+  },
+  "c4_objet18": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 18
+  },
+  "c4_objet19": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 19
+  },
+  "c4_objet28": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 28
+  },
+  "c4_objet32": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 32
+  },
+  "c4_objet45": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 45
+  },
+  "c4_objet46": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 46
+  },
+  "c4_objet7": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 7
+  },
+  "c4_objet8": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 8
+  },
+  "c4_objet9": {
+    "type": "objet",
+    "chapitre": 4,
+    "id": 9
+  },
+  "c5_objet11": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 11
+  },
+  "c5_objet12": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 12
+  },
+  "c5_objet13": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 13
+  },
+  "c5_objet8": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 8
+  },
+  "c5_objet9": {
+    "type": "objet",
+    "chapitre": 5,
+    "id": 9
+  },
+  "c6_objet12": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 12
+  },
+  "c6_objet13": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 13
+  },
+  "c6_objet14": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 14
+  },
+  "c6_objet15": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 15
+  },
+  "c6_objet16": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 16
+  },
+  "c6_objet21": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 21
+  },
+  "c6_objet9": {
+    "type": "objet",
+    "chapitre": 6,
+    "id": 9
+  }
+}

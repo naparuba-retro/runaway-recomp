@@ -1,0 +1,47 @@
+{
+  "crypte": {
+    "titre": "Explorer le cimetière et la crypte",
+    "indice": "Une vieille dame vous attend. Le sous-sol de la crypte cache des choses.",
+    "piste": "Outils au pied d'une statue, urne près d'un tableau, et le coffre du corbillard.",
+    "reponse": {
+      "1": "Prenez le ruban sur la tombe et allez derrière la crypte.",
+      "2": "Parlez à Agatha, prenez la lampe torche.",
+      "3": "Au sous-sol, déplacez le tableau et prenez l'urne.",
+      "4": "Fouillez le coffre du corbillard : la sangle."
+    }
+  },
+  "chapelle": {
+    "titre": "Fouiller la chapelle",
+    "indice": "Une trappe sous vos pieds, une boîte en hauteur.",
+    "piste": "La boîte ne s'ouvre pas là-haut.",
+    "reponse": {
+      "1": "Soulevez le paillasson, ouvrez la trappe, prenez le gant.",
+      "2": "Faites tomber la boîte et examinez-la : une clé.",
+      "3": "Ouvrez la grille, prenez le panier et tirez la corde."
+    }
+  },
+  "atelier": {
+    "titre": "Visiter l'atelier",
+    "indice": "Les cloches ont fait venir quelqu'un.",
+    "piste": "Regardez dans ses outils.",
+    "reponse": {
+      "1": "Parlez à Luanne : vous obtenez la notice.",
+      "2": "Prenez la lime."
+    }
+  },
+  "fin": {
+    "titre": "Se débarrasser de Luanne et libérer Brian",
+    "indice": "Luanne ne comprend pas sa notice. Agatha a besoin d'un Suédois et d'énergies positives.",
+    "piste": "Lampe sur le livre de la chapelle ; un gant d'eau, un réfrigérateur et une urne pour le câble.",
+    "reponse": {
+      "1": "Gant rempli d'eau au réfrigérateur ; videz les cendres dans la boîte et reprenez le gant avec l'urne.",
+      "2": "Éclairez le livre de la chapelle avec la torche, puis utilisez la notice dessus.",
+      "3": "Refroidissez le câble au sous-sol avec l'urne glacée.",
+      "4": "Rappelez la notice à Agatha, donnez la traduction à Luanne et prenez la scie.",
+      "5": "À l'entrée du cimetière, prenez le cric ; redressez la statue derrière la crypte.",
+      "6": "Limez le bloc au fond du tunnel, attachez les deux sangles.",
+      "7": "Fabriquez l'outil avec scie et panier, coupez le câble.",
+      "8": "Brisez le mur avec le piquet."
+    }
+  }
+}

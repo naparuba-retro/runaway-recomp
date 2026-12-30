@@ -1,0 +1,49 @@
+{
+  "descente": {
+    "titre": "Descendre vers le village",
+    "indice": "Une corde ne tient que bien ancrée.",
+    "piste": "Il faut un clou, et de quoi l'arracher.",
+    "reponse": {
+      "1": "Ramassez planche, tête de pioche et fémur.",
+      "2": "Faites une pioche et arrachez le grand clou.",
+      "3": "Essayez la corde sur le rocher, plantez le clou, attachez la corde."
+    }
+  },
+  "crypte": {
+    "titre": "Ouvrir la crypte",
+    "indice": "La bouche de la statue est encombrée.",
+    "piste": "Une branche fait un bon cure-bouche.",
+    "reponse": {
+      "1": "Essayez le crucifix sur le monolithe.",
+      "2": "Prenez une branche du buisson et nettoyez la bouche.",
+      "3": "Remettez la clé, entrez."
+    }
+  },
+  "tomahawk": {
+    "titre": "S'équiper d'une lame",
+    "indice": "Une grotte, au fond à droite.",
+    "piste": "Regardez près de la statue.",
+    "reponse": {
+      "1": "Prenez le tomahawk dans la grotte."
+    }
+  },
+  "corde": {
+    "titre": "Récupérer de la corde",
+    "indice": "La vôtre est restée accrochée là-haut.",
+    "piste": "On peut remonter par les toits.",
+    "reponse": {
+      "1": "Entrez dans une maison au fond à gauche.",
+      "2": "Sur le toit : porte de gauche, puis la plus à droite, puis celle de gauche.",
+      "3": "Coupez la corde et ramassez le bout."
+    }
+  },
+  "attelle": {
+    "titre": "Soigner la jambe de Gina",
+    "indice": "Deux planchettes et un lien.",
+    "piste": "Le tomahawk sait aussi couper le bois.",
+    "reponse": {
+      "1": "Coupez la longue planche.",
+      "2": "Ajoutez la corde et posez l'attelle sur Gina."
+    }
+  }
+}

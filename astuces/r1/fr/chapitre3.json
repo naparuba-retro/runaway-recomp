@@ -1,0 +1,92 @@
+{
+  "cabane": {
+    "titre": "Sortir de la cabane",
+    "indice": "Le soleil et le congélateur peuvent travailler pour vous.",
+    "piste": "Ce qui fond s'allège, et ce qu'il y a dessous se découvre.",
+    "reponse": {
+      "1": "Ramassez soufflet, nettoyant, boule de portemanteau, pied-de-biche et peau de chamois.",
+      "2": "Mouillez la peau de chamois avec le nettoyant et lavez la petite fenêtre.",
+      "3": "Ouvrez le couvercle du congélateur, débranchez-le, ouvrez la vidange.",
+      "4": "Poussez le congélateur, forcez la trappe et ouvrez-la."
+    }
+  },
+  "camp": {
+    "titre": "Faire le tour du bus",
+    "indice": "Les filles ont beaucoup d'affaires, et quelques soucis.",
+    "piste": "Regardez sous les lits, au fond du bus et sous la grille.",
+    "reponse": {
+      "1": "Fouillez la malle de Lula.",
+      "2": "Prenez rouge à lèvres, lunettes et aspirateur dans le bus.",
+      "3": "Au fond, parlez à Carla du réfrigérateur.",
+      "4": "Aspirez la grille pour récupérer le cachet.",
+      "5": "Prenez le fil et l'aiguille près des bottes."
+    }
+  },
+  "poudre": {
+    "titre": "Fabriquer une munition",
+    "indice": "Le vieux wagon garde de la poudre.",
+    "piste": "Il faut percer le bon baril avec un outil que vous fabriquerez.",
+    "reponse": {
+      "1": "Au cimetière d'avions, prenez la chaîne vide et le casque.",
+      "2": "Prenez le seau sous la cabane.",
+      "3": "Assemblez la vis du seau et la boule : voilà un tournevis.",
+      "4": "Percez le baril de poudre, seau dessous.",
+      "5": "Remplissez le rouge à lèvres de poudre."
+    }
+  },
+  "huile": {
+    "titre": "Obtenir l'huile solaire",
+    "indice": "Mariola ne prête son huile que quand elle se trouve assez bronzée.",
+    "piste": "Échangez ses lunettes contre des lunettes plus sombres.",
+    "reponse": {
+      "1": "Trempez vos lunettes dans la flaque du puits de pétrole.",
+      "2": "Au camp, attendez qu'elle pose les siennes et échangez.",
+      "3": "Prenez l'huile solaire."
+    }
+  },
+  "mitrailleuse": {
+    "titre": "Plan : bloquer les tueurs",
+    "indice": "La mitrailleuse de l'avion est grippée et vide.",
+    "piste": "Il faut la graisser, puis une chaîne pleine.",
+    "reponse": {
+      "1": "Prenez tous les rouges à lèvres et remplissez-les de poudre.",
+      "2": "Mettez les balles dans la chaîne vide.",
+      "3": "Graissez la mitrailleuse avec l'huile solaire.",
+      "4": "Chargez la chaîne."
+    }
+  },
+  "hangar": {
+    "titre": "Plan : trouver de quoi s'envoler",
+    "indice": "Le gardien du hangar a soif. Encore faut-il l'occuper.",
+    "piste": "Une ancienne basketteuse saurait le distraire.",
+    "reponse": {
+      "1": "Regardez par la porte puis la fenêtre de derrière.",
+      "2": "Recousez le ballon, gonflez-le avec le soufflet.",
+      "3": "Lancez-le à Lula.",
+      "4": "Pendant la partie, mettez le cachet dans la bière."
+    }
+  },
+  "explosifs": {
+    "titre": "Plan : attirer les tueurs dehors",
+    "indice": "Il faut des explosifs. Les fourmis adorent le beurre de cacahuètes.",
+    "piste": "La remise est fermée : faites-la ouvrir par les fourmis. La clé du réfrigérateur est cachée derrière le bus.",
+    "reponse": {
+      "1": "Prenez le pot de beurre de cacahuètes près de Rocco.",
+      "2": "Frappez la moto au pied-de-biche et prenez le repose-pied.",
+      "3": "Enfoncez-le dans l'essieu du bus, tournez la manivelle, fouillez la sacoche.",
+      "4": "Ouvrez le réfrigérateur et prenez le beurre.",
+      "5": "Mettez beurre et cacahuètes dans le casque.",
+      "6": "Faites chauffer le casque sur le congélateur.",
+      "7": "Étalez la pâte sur la remise du wagon.",
+      "8": "Ramassez dynamite et détonateur."
+    }
+  },
+  "fin": {
+    "titre": "Lancer l'évasion",
+    "indice": "Il ne manque plus qu'un grand bruit.",
+    "piste": "Le puits de pétrole fera l'affaire.",
+    "reponse": {
+      "1": "Installez les explosifs au puits de pétrole."
+    }
+  }
+}

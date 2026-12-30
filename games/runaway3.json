@@ -1,0 +1,35 @@
+{
+  "id": "runaway3",
+  "name": "Runaway 3: A Twist of Fate",
+  "gog_id": "1207659083",
+  "available": true,
+  "method": "lift",
+  "source": "r3",
+  "note": "Version d'essai : terminé de bout en bout en test automatique sur PC, mais un blocage non expliqué au chapitre 4 (piscine). Tactile et Steam Deck pas encore testés.",
+  "files": {
+    "RATOF.exe": {
+      "size": 4448256,
+      "sha256": "5e0ff96b243bf7380b00479813e210e04af156d1e6443efc673896e25ea3f02f"
+    },
+    "binkw32.dll": {
+      "size": 193024,
+      "sha256": "de7820f6b557c60f250146e863579c9d1a0673dc92e2110829031a5783f4245c"
+    },
+    "mss32.dll": {
+      "size": 387072,
+      "sha256": "80489bfaa44f9cae8a2ba85a81e59ab0c5855fcdced468dc3e7013c23f855d73"
+    }
+  },
+  "folders": [
+    "Dataa",
+    "Datav",
+    "Resource",
+    "mss"
+  ],
+  "exe": "RATOF.exe",
+  "outputs": [
+    "runaway3_native.exe",
+    "native_game.dll",
+    "d3dx9_35.dll"
+  ]
+}
