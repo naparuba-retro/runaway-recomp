@@ -8,7 +8,7 @@ permissions:
   contents: write
 jobs:
   release:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest      # nothing here needs Windows: the job only zips
     steps:
       - uses: actions/checkout@v4
       - name: Embeddable Python
@@ -16,12 +16,12 @@ jobs:
         run: |
           mkdir -p runtime/python-3.11.9
           curl -sSfL -o python-embed.zip https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip
-          /c/Windows/System32/tar.exe -xf python-embed.zip -C runtime/python-3.11.9
+          unzip -q python-embed.zip -d runtime/python-3.11.9
       - name: Zip
         shell: bash
         run: |
-          runtime/python-3.11.9/python.exe -I -c "import json; json.load(open('recomplauncher.json'))"
-          runtime/python-3.11.9/python.exe -I tools/release.py "${GITHUB_REF_NAME#v}"
+          python3 -I -c "import json; json.load(open('recomplauncher.json'))"
+          python3 -I tools/release.py "${GITHUB_REF_NAME#v}"
       - name: Release
         shell: bash
         env:
