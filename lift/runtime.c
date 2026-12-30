@@ -8,6 +8,7 @@
 #include <audiopolicy.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include "lift.h"
 
 const u8 lift_parity[256] = {
@@ -295,6 +296,30 @@ static HRESULT WINAPI no24_create(GUID* guid, void** out, const GUID* iid, void*
 static void no24_boot(void) {      /* after the touch layer: its wrapper (if on) stays inside ours */
     next_create = *(CreateFn*)0x5cb000; hid_put(0x5cb000, (void*)no24_create);      /* the game's import table (Runaway2.exe): DirectDrawCreateEx */
 }
+/* Under Proton the display driver saved by the Windows install is unknown, so the game asks for one in a small window that
+   stays hidden behind the screen in game mode.  Accept its first choice (the game then saves it).  Windows is left alone. */
+struct pick { HWND combo, button; };
+static BOOL CALLBACK pick_child(HWND h, LPARAM l) {
+    struct pick* p = (struct pick*)l; char c[32]; GetClassNameA(h, c, sizeof c);
+    if (!lstrcmpiA(c, "ComboBox")) p->combo = h; else if (!lstrcmpiA(c, "Button") && (GetWindowLongA(h, GWL_STYLE) & 0xF) <= BS_DEFPUSHBUTTON) {      /* the left one is "Accept", the other "Cancel" */
+        RECT r, b; GetWindowRect(h, &r); if (p->button) GetWindowRect(p->button, &b); if (!p->button || r.left < b.left) p->button = h; }
+    return TRUE;
+}
+static BOOL CALLBACK pick_window(HWND h, LPARAM l) {
+    WCHAR t[64] = L""; struct pick p = { 0, 0 };      /* the window belongs to "Video card setup.exe", which the game starts */
+    /* InternalGetWindowText: GetWindowText would send a message to the game's own windows, whose thread is waiting for that program */
+    if (!IsWindowVisible(h)) return TRUE; InternalGetWindowText(h, t, 64); if (wcsncmp(t, L"RUNAWAY 2", 9)) return TRUE;
+    EnumChildWindows(h, pick_child, (LPARAM)&p); if (!p.combo || !p.button) return TRUE;
+    printf("lift: display driver window accepted\n"); SetForegroundWindow(h); PostMessageA(h, WM_COMMAND, MAKEWPARAM(GetDlgCtrlID(p.button), BN_CLICKED), (LPARAM)p.button); *(int*)l = 1; return FALSE;
+}
+static DWORD WINAPI pick_thread(LPVOID unused) {
+    int i, done = 0; (void)unused;
+    for (i = 0; i < 600 && !done; i++) { Sleep(200); EnumWindows(pick_window, (LPARAM)&done); }
+    return 0;
+}
+static void pick_boot(void) {
+    if (GetProcAddress(GetModuleHandleA("ntdll.dll"), "wine_get_version")) CloseHandle(CreateThread(0, 0, pick_thread, 0, 0, 0));
+}
 void rt_boot(void);
 __declspec(dllexport) int game_main(void* hInstance, int show) {
     DWORD old;
@@ -307,6 +332,7 @@ __declspec(dllexport) int game_main(void* hInstance, int show) {
     no24_boot();
     hid_boot();
     fps_boot();
+    pick_boot();
     ((void (*)(void))lift_entry)();      /* faults once: that is the translated entry point */
     printf("lift: entry returned\n"); ExitProcess(0); return 0;
 }

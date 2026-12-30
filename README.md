@@ -6,8 +6,8 @@ installed copy of each game. Windows, and Steam Deck through Proton.
 | Game | How it is rebuilt | Build time | State |
 |---|---|---|---|
 | Runaway: A Road Adventure | decompiled with Ghidra on your PC, then recompiled | about 20 minutes the first time | finished end to end; touch works on the Steam Deck |
-| Runaway 2: The Dream of the Turtle | static translation of the program | a few minutes | finished end to end on PC; does not start under Proton yet |
-| Runaway 3: A Twist of Fate | static translation of the program | a few minutes | trial version: unexplained block in chapter 4 (pool); touch and Deck untested |
+| Runaway 2: The Dream of the Turtle | static translation of the program | a few minutes | finished end to end on PC; starts on the Steam Deck |
+| Runaway 3: A Twist of Fate | static translation of the program | a few minutes | trial version: unexplained block in chapter 4 (pool); stays on a white screen on the Steam Deck |
 
 ## Screenshots
 
@@ -39,6 +39,12 @@ library) from their official sites into its own folder, under their respective l
 the Microsoft compiler licence. It builds from a copy of each game kept in its `recompdata` folder (about 15 GB for the tools, plus 5 to 8 GB per
 game); your own install is only read. Pushing a `v*` tag publishes the release zip (`tools/release.py`). Not tried with the launcher itself, on a fresh PC
 or under Proton.
+
+## Steam Deck
+
+Build on the Windows PC, then send the result to the Deck: at the end of the builder, give the Deck's address and SSH key or password
+(SSH must be enabled on the Deck), or copy to a USB drive. On the Deck, add the `*_native.exe` as a non-Steam game, force Proton, and play in
+Game Mode (that is where touch works). Building on the Deck itself has never been tried.
 
 ## What is in this repository
 

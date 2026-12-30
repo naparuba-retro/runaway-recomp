@@ -28,8 +28,8 @@ def inspect(c, remote_dir):
     try: names = s.listdir(path); r['exists'] = True
     except IOError: names = []
     if r['exists']:
-        r['has_game'] = 'Runaway.exe' in names
-        r['has_native'] = [n for n in ('runaway_native.exe', 'native_game.dll') if n in names]
+        gs = pipeline.games().values(); r['has_game'] = any(g['exe'] in names for g in gs)
+        r['has_native'] = sorted({f for g in gs for f in g['outputs'] if f in names and f.startswith(('runaway', 'native'))})
         r['dgvoodoo'] = [n for n in names if n in DGV]
     parent = path if r['exists'] else posixpath.dirname(path)
     _, o, _ = c.exec_command("df -Pk '%s' | tail -1" % parent.replace("'", ''))
