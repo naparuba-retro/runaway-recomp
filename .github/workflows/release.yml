@@ -10,7 +10,10 @@ jobs:
   release:
     runs-on: ubuntu-latest      # nothing here needs Windows: the job only zips
     steps:
-      - uses: actions/checkout@v4
+      # not actions/checkout: it takes this repository's 64-character (SHA-256) commit ids for branch names; git clone reads the format itself
+      - name: Sources
+        shell: bash
+        run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
       - name: Embeddable Python
         shell: bash
         run: |
