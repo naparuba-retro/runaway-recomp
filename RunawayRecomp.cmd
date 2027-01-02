@@ -1,5 +1,5 @@
 @echo off
-rem What recomplauncher.json runs: "prepare" builds the games, "play" starts one. See app\rl.py.
+rem What recomplauncher.json runs: opens the builder's window. See app\rl.py.
 setlocal
 set "PYDIR=%~dp0runtime\python-3.11.9"
 if exist "%PYDIR%\python.exe" goto run

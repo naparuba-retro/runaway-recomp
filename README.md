@@ -35,10 +35,9 @@ library) from their official sites into its own folder, under their respective l
 
 ## RecompLauncher
 
-`recomplauncher.json` lets [RecompLauncher](https://recomplauncher.com) set up and start the games: you point it at your installed folders and accept
-the Microsoft compiler licence. It builds from a copy of each game kept in its `recompdata` folder (about 15 GB for the tools, plus 5 to 8 GB per
-game); your own install is only read. Pushing a `v*` tag publishes the release zip (`tools/release.py`). Not tried with the launcher itself, on a fresh PC
-or under Proton.
+`recomplauncher.json` lets [RecompLauncher](https://recomplauncher.com) install this release; Play opens the builder's own window, the same as
+`start.bat`: point it at your installed folders, build, then install on the PC or send to the Steam Deck. The tools and the builds are kept in the
+launcher's `recompdata/builder` folder. Pushing a `v*` tag publishes the release zip (`tools/release.py`).
 
 ## Steam Deck
 

@@ -3,128 +3,12 @@
   "format": 1,
   "name": "Runaway Recomp",
   "repo": "naparuba-retro/runaway-recomp",
-  "inputs": [
-    {
-      "id": "runaway1",
-      "label": "Your installed Runaway: A Road Adventure folder (GOG)",
-      "help": "The folder that contains Runaway.exe. It is only read.",
-      "formats": [
-        {
-          "type": "folder"
-        }
-      ],
-      "check": {
-        "file": "Runaway.exe"
-      }
-    },
-    {
-      "id": "runaway2",
-      "label": "Your installed Runaway 2: The Dream of the Turtle folder (GOG)",
-      "help": "The folder that contains Runaway2.exe. It is only read.",
-      "formats": [
-        {
-          "type": "folder"
-        }
-      ],
-      "check": {
-        "file": "Runaway2.exe"
-      }
-    },
-    {
-      "id": "runaway3",
-      "label": "Your installed Runaway 3: A Twist of Fate folder (GOG)",
-      "help": "The folder that contains RATOF.exe. It is only read.",
-      "formats": [
-        {
-          "type": "folder"
-        }
-      ],
-      "check": {
-        "file": "RATOF.exe"
-      }
-    }
-  ],
-  "prepare": {
-    "program": [
-      "RunawayRecomp.cmd"
-    ],
-    "args": [
-      "prepare",
-      "--runaway1={input:runaway1}",
-      "--runaway2={input:runaway2}",
-      "--runaway3={input:runaway3}"
-    ],
-    "label": "Building the game from your copy",
-    "keeps_copy": true,
-    "options": [
-      {
-        "id": "vs_license",
-        "label": "Microsoft C++ Build Tools",
-        "note": "Downloaded from Microsoft into the game's folder to compile it.",
-        "required": true,
-        "args": [
-          "--accept-vs-license"
-        ],
-        "license": {
-          "name": "Microsoft Visual Studio license terms",
-          "url": "https://visualstudio.microsoft.com/license-terms/"
-        }
-      }
-    ]
-  },
   "start": {
     "program": [
       "RunawayRecomp.cmd"
     ],
-    "args": [
-      "play"
-    ],
-    "opens": "game"
+    "opens": "launcher"
   },
-  "games": [
-    {
-      "id": "r1",
-      "name": "Runaway: A Road Adventure",
-      "args": [
-        "--game=runaway1"
-      ],
-      "inputs": [
-        "runaway1"
-      ],
-      "opens": "game",
-      "saves": [
-        "{data}/games/runaway1/SAVEGAME"
-      ]
-    },
-    {
-      "id": "r2",
-      "name": "Runaway 2: The Dream of the Turtle",
-      "args": [
-        "--game=runaway2"
-      ],
-      "inputs": [
-        "runaway2"
-      ],
-      "opens": "game",
-      "saves": [
-        "{data}/games/runaway2/SAVEGAME"
-      ]
-    },
-    {
-      "id": "r3",
-      "name": "Runaway 3: A Twist of Fate",
-      "args": [
-        "--game=runaway3"
-      ],
-      "inputs": [
-        "runaway3"
-      ],
-      "opens": "game",
-      "saves": [
-        "{data}/games/runaway3/userdata"
-      ]
-    }
-  ],
   "system": {
     "recommended": {
       "os": "Windows",
